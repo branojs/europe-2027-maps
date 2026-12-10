@@ -220,6 +220,10 @@
               47.2
             ],
             [
+              21.2,
+              46.2
+            ],
+            [
               23.3,
               44.7
             ],
@@ -350,6 +354,23 @@
         "coordinates": [
           1.7,
           50.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "return-waypoint",
+        "name": "Return example",
+        "kind": "location",
+        "category": "overview-stop",
+        "description": "Added for the data-only publication acceptance check."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2,
+          46.2
         ]
       }
     }

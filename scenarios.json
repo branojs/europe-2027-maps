@@ -40,7 +40,7 @@
       "name": "Transcontinental test",
       "status": "test",
       "description": "Synthetic China–Europe round trip with outbound, circuit and return sections.",
-      "revision": 1,
+      "revision": 2,
       "updatedAt": "2026-12-10",
       "geojson": "routes/transcontinental-test.geojson",
       "color": "#176d58",
@@ -50,7 +50,7 @@
         "drivingDays": 36,
         "durationDays": 80
       },
-      "notes": "Independently drawn schematic geometry and fictional statistics for display testing."
+      "notes": "Independently drawn schematic geometry and fictional statistics for display testing. Revision 2 adds a synthetic waypoint and adjusts the schematic return line."
     }
   ]
 }
