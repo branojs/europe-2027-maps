@@ -1,4 +1,4 @@
-import {coordinatesOf, fetchData, validateGeoJSON, validateManifest} from './data.js';
+import {coordinatesOf, fetchData, routeSourcesOf, validateGeoJSON, validateManifest} from './data.js';
 
 const $ = id => document.getElementById(id);
 const create = (tag, content, className) => {
@@ -43,7 +43,7 @@ let loadGeneration = 0;
 let popup;
 let mapTimeout;
 let basemapFailed = false;
-const featuresByScenario = new Map();
+const dataByScenario = new Map();
 const pending = new Map();
 const groupsOff = new Set();
 const categoriesOff = new Set();
@@ -218,6 +218,11 @@ function renderStats() {
   const revision = `Revision ${selected.revision} · Updated ${selected.updatedAt ?? 'unavailable'}`;
   panel.append(create('p', `${revision} · Calculated ${selected.calculatedAt ?? 'unavailable'}`, 'revision'));
 
+  const download = create('a', 'Download GeoJSON', 'route-download');
+  download.href = scenarioDataUrl(selected).href;
+  download.download = '';
+  panel.append(download);
+
   const compared = activeScenarios();
   if (compared.length < 2) return;
   const reference = manifest.scenarios.find(s => s.id === manifest.referenceScenarioId);
@@ -259,12 +264,16 @@ function updateLink() {
   history.replaceState(null, '', url);
 }
 
-function getFeatures(scenario) {
+function scenarioDataUrl(scenario) {
+  const url = new URL(scenario.geojson, document.baseURI);
+  url.searchParams.set('revision', scenario.revision);
+  return url;
+}
+
+function getScenarioData(scenario) {
   if (!pending.has(scenario.id)) {
-    const url = new URL(scenario.geojson, document.baseURI);
-    url.searchParams.set('revision', scenario.revision);
-    pending.set(scenario.id, fetchData(url).then(validateGeoJSON).then(features => {
-      featuresByScenario.set(scenario.id, features);
+    pending.set(scenario.id, fetchData(scenarioDataUrl(scenario)).then(data => {
+      dataByScenario.set(scenario.id, {features: validateGeoJSON(data), sources: routeSourcesOf(data)});
     }).catch(error => {
       pending.delete(scenario.id);
       throw error;
@@ -278,14 +287,15 @@ async function refreshSelection({fit = false, writeLink = true, message = ''} = 
   if (writeLink) updateLink();
   renderScenarios();
   renderStats();
+  renderRouteCredits();
   paint();
   renderLayers();
   updateFitButtons();
   const scenarios = activeScenarios();
-  const loading = scenarios.some(scenario => !featuresByScenario.has(scenario.id));
+  const loading = scenarios.some(scenario => !dataByScenario.has(scenario.id));
   const requested = scenarios.map(async scenario => {
     try {
-      await getFeatures(scenario);
+      await getScenarioData(scenario);
       return '';
     } catch (error) {
       return `${scenario.name} (${scenario.geojson}): ${error.message}`;
@@ -300,14 +310,53 @@ async function refreshSelection({fit = false, writeLink = true, message = ''} = 
   $('data-error').textContent = [message, ...errors].filter(Boolean).join(' ');
   dataReady = true;
   updateLoading();
+  renderRouteCredits();
   renderLayers();
   paint();
   updateFitButtons();
   if (fit && map) fitMap(false, false);
 }
 
+function renderRouteCredits() {
+  const sources = new Set(activeScenarios().flatMap(scenario => dataByScenario.get(scenario.id)?.sources ?? []));
+  const pipeworx = sources.has('pipeworx-osrm');
+  const fossgis = sources.has('fossgis-osrm');
+  const routed = pipeworx || fossgis;
+  const credits = $('route-credits');
+  credits.replaceChildren();
+  $('osrm-credits').hidden = routed;
+
+  const link = (label, href) => {
+    const anchor = create('a', label);
+    anchor.href = href;
+    credits.append(anchor);
+  };
+  if (routed) {
+    credits.append('Route data © ');
+    link('OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright');
+    credits.append(' (');
+    link('ODbL 1.0', 'https://opendatacommons.org/licenses/odbl/1-0/');
+    credits.append(') · ');
+    link('OSRM', 'https://project-osrm.org/');
+    if (pipeworx) {
+      credits.append(' · ');
+      link('Pipeworx', 'https://pipeworx.io/packs/osrm/');
+    }
+    if (fossgis) {
+      credits.append(' · ');
+      link('FOSSGIS', 'https://routing.openstreetmap.de/about.html');
+    }
+  }
+  if (sources.has('schematic')) {
+    if (routed) credits.append(' · ');
+    credits.append('Schematic data © Europe 2027 contributors (');
+    link('CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/');
+    credits.append(')');
+  }
+}
+
 function allFeatures(scenario) {
-  return featuresByScenario.get(scenario.id) ?? [];
+  return dataByScenario.get(scenario.id)?.features ?? [];
 }
 
 function visibleFeatures(scenario) {
@@ -364,7 +413,7 @@ function paint() {
   for (const id of sourceIds) map.removeSource(id);
   layerIds.length = sourceIds.length = hitIds.length = 0;
 
-  const loaded = activeScenarios().filter(scenario => featuresByScenario.has(scenario.id));
+  const loaded = activeScenarios().filter(scenario => dataByScenario.has(scenario.id));
   const routes = [];
   const points = [];
   const dark = $('basemap').value === 'dark';
@@ -373,7 +422,7 @@ function paint() {
     const features = visibleFeatures(scenario).map(feature => ({...feature, properties: {
       ...feature.properties, scenario: scenario.id, pattern: routePattern(feature.properties)
     }}));
-    map.addSource(source, {type: 'geojson', data: collection(features), attribution: '© Expedition scenario contributors'});
+    map.addSource(source, {type: 'geojson', data: collection(features)});
     sourceIds.push(source);
     const width = Math.max(3, 4 + Math.min(6, (loaded.length - 1 - index) * 3));
     const widthByZoom = ['interpolate', ['linear'], ['zoom'], 2, width * .72, 5, width];

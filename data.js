@@ -3,6 +3,11 @@ const statuses = ['working', 'candidate', 'selected', 'archived', 'test'];
 const stats = ['distanceKm', 'drivingHours', 'drivingDays', 'durationDays'];
 const transports = ['road', 'ferry', 'other'];
 const geometryStatuses = ['calculated', 'schematic', 'unverified'];
+const sourceLicenses = new Map([
+  ['schematic', 'CC-BY-4.0'],
+  ['pipeworx-osrm', 'ODbL-1.0'],
+  ['fossgis-osrm', 'ODbL-1.0']
+]);
 const palette = ['#1766af', '#b24629', '#6f3692', '#09755f', '#ad2a64', '#806000'];
 const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
@@ -83,10 +88,24 @@ function validPosition(position) {
 
 const validLine = line => Array.isArray(line) && line.length >= 2 && line.every(validPosition);
 
+export function routeSourcesOf(data) {
+  if (data.routeData === undefined) return [];
+  const {sources, attribution, licenses} = data.routeData ?? {};
+  requireValue(Array.isArray(sources) && sources.length > 0 && sources.every(source => sourceLicenses.has(source)),
+    'routeData.sources must list recognized route data sources.');
+  requireValue(nonempty(attribution), 'routeData.attribution must include the source credit.');
+  for (const id of new Set(sources.map(source => sourceLicenses.get(source)))) {
+    requireValue(Array.isArray(licenses) && licenses.some(license => license?.id === id && nonempty(license.url)),
+      `routeData.licenses must include a URL for ${id}.`);
+  }
+  return sources;
+}
+
 export function validateGeoJSON(data) {
   requireValue(isObject(data) && data.type === 'FeatureCollection' && Array.isArray(data.features),
     'Expected a GeoJSON FeatureCollection.');
   requireValue(data.features.length > 0, 'The FeatureCollection has no features.');
+  const sources = routeSourcesOf(data);
   const ids = new Set();
   return data.features.map((feature, index) => {
     const label = `Feature ${index + 1}`;
@@ -111,6 +130,8 @@ export function validateGeoJSON(data) {
     requireValue(p.group === undefined || isId(p.group), `${p.id}: invalid route group.`);
     requireValue(p.transport === undefined || transports.includes(p.transport), `${p.id}: invalid transport.`);
     requireValue(p.geometryStatus === undefined || geometryStatuses.includes(p.geometryStatus), `${p.id}: invalid geometryStatus.`);
+    requireValue(p.geometryStatus !== 'calculated' || sources.some(source => source !== 'schematic'),
+      `${p.id}: calculated routes require OSRM provenance in routeData.sources.`);
     validateNumbers(p, ['distanceKm', 'drivingHours'], p.id);
     return {type: 'Feature', geometry: g,
       properties: {id: p.id, name: p.name, kind: p.kind, group: p.group ?? 'route',

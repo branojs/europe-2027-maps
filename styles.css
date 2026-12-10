@@ -73,6 +73,17 @@ fieldset { border: 0; padding: 0; margin: 15px 0 0; min-width: 0; }
 legend { padding: 0; font-size: .81rem; font-weight: 650; margin-bottom: 4px; }
 .layer-list { display: flex; flex-wrap: wrap; gap: 4px 12px; }
 .layer-list label { display: flex; align-items: center; gap: 6px; min-height: 40px; font-size: .84rem; cursor: pointer; }
+.route-attribution {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px;
+  flex: 0 0 auto; padding: 6px max(12px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+  border-top: 1px solid var(--line); background: var(--paper); color: var(--muted); font-size: .8rem;
+}
+.route-attribution a, .route-attribution summary, .route-download { color: var(--accent); }
+.route-attribution summary { text-decoration: underline; }
+.route-attribution p:empty { display: none; }
+.route-attribution details[open] { flex-basis: 100%; }
+.route-attribution details p { margin-top: 3px; }
+.route-download { display: inline-block; margin-top: 8px; font-size: .85rem; }
 .map-stage { position: relative; isolation: isolate; flex: 1; min-width: 0; background: #d5e1e2; }
 #map { position: absolute; inset: 0; }
 .map-actions { position: absolute; z-index: 1; display: flex; gap: 6px; top: 14px; left: max(14px, env(safe-area-inset-left)); }

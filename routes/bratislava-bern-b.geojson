@@ -1,5 +1,12 @@
 {
   "type": "FeatureCollection",
+  "routeData": {
+    "sources": ["schematic"],
+    "attribution": "Independently authored schematic geometry © Europe 2027 contributors.",
+    "licenses": [
+      {"id": "CC-BY-4.0", "url": "https://creativecommons.org/licenses/by/4.0/"}
+    ]
+  },
   "features": [
     {
       "type": "Feature",
