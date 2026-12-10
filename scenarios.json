@@ -57,7 +57,7 @@
       "name": "Independent publishing test",
       "status": "test",
       "description": "Synthetic expedition-scale geometry created from the planning conversation to verify the independent publication workflow.",
-      "revision": 1,
+      "revision": 2,
       "updatedAt": "2026-12-10",
       "geojson": "routes/independent-acceptance.geojson",
       "color": "#7839ad",
@@ -67,7 +67,7 @@
         "drivingDays": null,
         "durationDays": null
       },
-      "notes": "Not a navigable road route or approved itinerary. No route provider used."
+      "notes": "Revision 2: synthetic London waypoint added; not a navigable road route or approved itinerary. No route provider used."
     }
   ]
 }

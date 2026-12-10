@@ -75,6 +75,10 @@
             48.86
           ],
           [
+            -0.1276,
+            51.5072
+          ],
+          [
             4.9,
             52.37
           ],
@@ -191,6 +195,23 @@
         "coordinates": [
           87.62,
           43.82
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "revision-two-waypoint",
+        "name": "London — revision 2 test marker",
+        "kind": "location",
+        "category": "overview-stop",
+        "description": "Synthetic publication test only; not an approved destination."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
         ]
       }
     }
