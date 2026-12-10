@@ -1,2 +1,40 @@
-# europe-2027-maps
-Europe 2027 expedition route explorer
+# Europe 2027
+
+An interactive map for exploring hypothetical overland expedition scenarios between China and Europe. The viewer displays route geometry and estimates supplied by external planning. Google Drive is authoritative for expedition decisions and management. GitHub hosts the public visualization.
+
+**Published map** [Europe 2027 Route Explorer](https://branojs.github.io/europe-2027-maps/)
+
+## Run locally
+
+From the repository root, run `python3 -m http.server 3000` and open [localhost:3000](http://localhost:3000/). Use an HTTP server so the browser can fetch JSON and load JavaScript modules. Internet access and WebGL are required for the map. A browser with local developer tools can inspect network requests and console errors. The project has no build or package installation step.
+
+## Repository
+
+| Path | Role |
+| --- | --- |
+| `index.html`, `styles.css`, `app.js`, `data.js` | Static application and data validation |
+| `scenarios.json` | Version 1 scenario catalog and labels |
+| `routes/*.geojson` | Scenario geometry and feature metadata |
+| `routes/test.geojson` | Original Bratislava–Bern geometry preserved as a fixture |
+| `assets/` | Vendored MapLibre GL JS and CSS, version 5.24.1, with license |
+| `.nojekyll` | Static Pages publication marker |
+| `AGENTS.md` | Data contract, examples and connector maintenance procedure |
+| `ACCEPTANCE.md` | Verification evidence and limitations |
+
+Vanilla HTML, CSS and JavaScript use MapLibre GL JS and OpenFreeMap public vector tiles. The built-in attribution control credits OpenFreeMap, OpenMapTiles and OpenStreetMap contributors. Scenario geometry consists of independently authored schematic test data. There are no API keys, paid map calls or subscription requirements.
+
+## Using the viewer
+
+Click a scenario name to inspect it and display its route. Check multiple scenarios to compare routes. Uncheck a scenario to hide it, or use **Reset to default** to restore the default and all layers. **Fit selected** frames the selected scenario’s visible geometry and **Fit visible** frames all displayed geometry. The map uses native drag, zoom, rotate and pitch controls, with a navigation compass for resetting orientation. **Show panel** opens controls on a phone, and fitting the map collapses it again.
+
+The **Map layers** controls affect all visible scenarios and keep their state while switching basemaps or projections. The route key shows the geometry conventions. Where routes overlap, broader and narrower strokes share the same geographic alignment. Click the overlap to inspect matching route sections. Shared paths with especially similar colors or many scenarios can still be hard to distinguish, so use the visibility controls for a closer comparison. Labels are reduced at continental zooms. Globe mode emphasizes overview and changes toward a planar view at local scales as MapLibre zooms in.
+
+Copy the address bar to share a selection. For example, [compare both Bratislava–Bern variants](https://branojs.github.io/europe-2027-maps/?scenario=bratislava-bern-a&scenario=bratislava-bern-b). Repeat the `scenario` parameter for multiple IDs and use optional `selected` for the scenario whose statistics should open. Links preserve the selection, while map position and layer settings are session controls.
+
+## Data and publishing
+
+Follow [AGENTS.md](AGENTS.md) for the version 1 manifest and GeoJSON schemas, defaults, worked examples and exact GitHub connector sequence. Ordinary updates edit only `scenarios.json` and files under `routes/`. Commit authorized public data to `main`. GitHub Pages publishes directly from the repository root. Once the Pages deployment for that commit succeeds, refresh the same site and confirm the revision displayed in the scenario panel. Git history retains prior versions. The app revalidates the manifest on reload and uses the scenario revision in each geometry request.
+
+A blank map can indicate WebGL or a network failure. Look for the map notice, try a different basemap, check whether the browser can reach `tiles.openfreemap.org`, and check that hardware acceleration is enabled. Data errors contain the affected file or feature. Restore or repair the file and increment the scenario revision before republishing. If a revision remains stale, check **Settings → Pages** for `main` and `/(root)`, confirm the Pages build includes your commit, and compare the deployed `scenarios.json` against `main`.
+
+The viewer never estimates distance or duration from coordinates. For very dense files use externally prepared, appropriately simplified display geometry. Use split lines at the antimeridian per RFC 7946. Automatic fitting is designed for the China–Europe extent and can include both world edges for data that spans the date line. OpenFreeMap availability determines basemap availability. Raster imagery, terrain, routing and offline use are outside the viewer’s scope.

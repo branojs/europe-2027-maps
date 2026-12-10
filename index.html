@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8f5">
+  <title>Europe 2027 · Expedition Route Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/maplibre-gl.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/maplibre-gl.js" defer></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="identity">
+      <span class="emblem" aria-hidden="true">✧</span>
+      <div><h1>Europe 2027</h1><p>Expedition Route Explorer</p></div>
+    </div>
+    <button id="panel-toggle" type="button" aria-controls="sidebar" aria-expanded="true">Hide panel</button>
+  </header>
+  <main class="workspace">
+    <aside id="sidebar" aria-label="Expedition scenarios">
+      <div class="panel-inner">
+        <section aria-labelledby="scenario-heading">
+          <div class="section-heading"><h2 id="scenario-heading">Scenarios</h2><button id="reset" class="quiet" type="button" disabled>Reset to default</button></div>
+          <p class="hint">Select a scenario for details. Use checkboxes to compare routes.</p>
+          <div id="scenario-list" class="scenario-list"></div>
+          <details id="archive" hidden><summary>Archived scenarios</summary><div id="archive-list" class="scenario-list"></div></details>
+        </section>
+        <section id="statistics" aria-labelledby="stats-heading"></section>
+        <section aria-labelledby="layers-heading">
+          <div class="section-heading"><h2 id="layers-heading">Map layers</h2></div>
+          <div class="map-settings">
+            <label>Basemap<select id="basemap"><option value="liberty">Liberty</option><option value="positron">Positron</option><option value="dark">Dark</option></select></label>
+            <label>Projection<select id="projection"><option value="mercator">Map</option><option value="globe">Globe</option></select></label>
+          </div>
+          <fieldset><legend>Route sections</legend><div id="route-layers" class="layer-list"></div></fieldset>
+          <fieldset><legend>Locations</legend><div id="point-layers" class="layer-list"></div></fieldset>
+        </section>
+      </div>
+    </aside>
+    <section class="map-stage" aria-label="Interactive route map">
+      <div id="map"></div>
+      <div class="map-actions" aria-label="Map extent">
+        <button id="fit-selected" type="button" disabled>Fit selected</button>
+        <button id="fit-all" type="button" disabled>Fit visible</button>
+      </div>
+      <div id="notice" role="status" aria-live="polite"><span id="loading">Loading map and scenarios…</span><span id="data-error"></span><span id="map-error"></span></div>
+      <details class="key">
+        <summary>Route key</summary>
+        <ul>
+          <li><i class="sample calculated"></i>Calculated road</li>
+          <li><i class="sample schematic"></i>Schematic</li>
+          <li><i class="sample ferry"></i>Ferry</li>
+          <li><i class="sample unverified"></i>Unverified</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <noscript>Enable JavaScript to view the expedition map.</noscript>
+</body>
+</html>

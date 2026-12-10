@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Schematic A",
+        "version": 2,
+        "id": "transit-01",
+        "kind": "route",
+        "group": "european-circuit",
+        "transport": "road",
+        "geometryStatus": "schematic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            17.11,
+            48.15
+          ],
+          [
+            16.37,
+            48.21
+          ],
+          [
+            13.04,
+            47.81
+          ],
+          [
+            11.58,
+            48.14
+          ],
+          [
+            9.18,
+            47.66
+          ],
+          [
+            7.45,
+            46.95
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bratislava",
+        "kind": "location",
+        "name": "Bratislava",
+        "category": "mandatory",
+        "description": "Eastern endpoint of the schematic comparison."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.11,
+          48.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bern",
+        "kind": "location",
+        "name": "Bern",
+        "category": "mandatory",
+        "description": "Western endpoint of the schematic comparison."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.45,
+          46.95
+        ]
+      }
+    }
+  ]
+}

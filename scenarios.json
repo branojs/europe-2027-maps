@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "defaultScenarioId": "bratislava-bern-a",
+  "referenceScenarioId": "bratislava-bern-a",
+  "routeGroups": {
+    "european-circuit": "European circuit"
+  },
+  "locationCategories": {
+    "mandatory": "Mandatory destinations"
+  },
+  "scenarios": [
+    {
+      "id": "bratislava-bern-a",
+      "name": "Bratislava–Bern A",
+      "status": "test",
+      "description": "Schematic comparison via Munich and St. Gallen.",
+      "revision": 2,
+      "updatedAt": "2026-12-10",
+      "geojson": "routes/bratislava-bern-a.geojson",
+      "color": "#1766af",
+      "notes": "Hypothetical test data. Distances and driving times are unavailable."
+    },
+    {
+      "id": "bratislava-bern-b",
+      "name": "Bratislava–Bern B",
+      "status": "test",
+      "description": "Schematic comparison via Innsbruck and the Alps.",
+      "revision": 2,
+      "updatedAt": "2026-12-10",
+      "geojson": "routes/bratislava-bern-b.geojson",
+      "color": "#b24629",
+      "notes": "Hypothetical test data. Distances and driving times are unavailable."
+    }
+  ]
+}
