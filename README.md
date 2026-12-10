@@ -31,6 +31,8 @@ The **Map layers** controls affect all visible scenarios and keep their state wh
 
 Copy the address bar to share a selection. For example, [compare both Bratislava–Bern variants](https://branojs.github.io/europe-2027-maps/?scenario=bratislava-bern-a&scenario=bratislava-bern-b). Repeat the `scenario` parameter for multiple IDs and use optional `selected` for the scenario whose statistics should open. Links preserve the selection, while map position and layer settings are session controls.
 
+For a continental view, open the [synthetic transcontinental round trip](https://branojs.github.io/europe-2027-maps/?scenario=transcontinental-test). Its geography and statistics are display fixtures.
+
 ## Data and publishing
 
 Follow [AGENTS.md](AGENTS.md) for the version 1 manifest and GeoJSON schemas, defaults, worked examples and exact GitHub connector sequence. Ordinary updates edit only `scenarios.json` and files under `routes/`. Commit authorized public data to `main`. GitHub Pages publishes directly from the repository root. Once the Pages deployment for that commit succeeds, refresh the same site and confirm the revision displayed in the scenario panel. Git history retains prior versions. The app revalidates the manifest on reload and uses the scenario revision in each geometry request.

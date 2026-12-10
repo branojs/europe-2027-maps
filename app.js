@@ -9,6 +9,7 @@ const create = (tag, content, className) => {
 };
 
 const styles = ['liberty', 'positron', 'dark'];
+const timeoutMessage = 'The basemap timed out. Try another style or refresh.';
 const styleUrl = name => `https://tiles.openfreemap.org/styles/${name}`;
 const routeStyles = {
   calculated: null,
@@ -34,6 +35,7 @@ const collection = features => ({type: 'FeatureCollection', features});
 let manifest;
 let map;
 let mapReady = false;
+let mapSettled = false;
 let dataReady = false;
 let active;
 let visible = new Set();
@@ -57,20 +59,21 @@ function setPanel(open) {
 }
 
 function updateLoading() {
-  $('loading').textContent = !dataReady ? 'Loading scenarios…' : !mapReady && !basemapFailed ? 'Loading basemap…' : '';
+  $('loading').textContent = !dataReady ? 'Loading scenarios…' : !mapSettled && !basemapFailed ? 'Loading basemap…' : '';
 }
 
 function useStyle(name) {
   if (!styles.includes(name) || !map) return;
   popup?.remove();
   mapReady = false;
+  mapSettled = false;
   basemapFailed = false;
   $('map-error').textContent = '';
   updateLoading();
   clearTimeout(mapTimeout);
   mapTimeout = setTimeout(() => {
     basemapFailed = true;
-    $('map-error').textContent = 'The basemap timed out. Try another style or refresh.';
+    $('map-error').textContent = timeoutMessage;
     updateLoading();
   }, 18000);
   map.setStyle(styleUrl(name), {diff: false});
@@ -97,7 +100,12 @@ function initializeMap() {
     map.on('idle', () => {
       if (!mapReady) return;
       clearTimeout(mapTimeout);
-      if (!basemapFailed) $('map-error').textContent = '';
+      mapSettled = true;
+      if ($('map-error').textContent === timeoutMessage) {
+        basemapFailed = false;
+        $('map-error').textContent = '';
+      }
+      updateLoading();
     });
     map.on('error', event => {
       if (!mapReady) {
@@ -107,6 +115,7 @@ function initializeMap() {
       } else if (event.sourceId || event.tile) {
         basemapFailed = true;
         $('map-error').textContent = 'Some basemap resources could not load. Try another style or refresh.';
+        updateLoading();
       }
     });
     map.on('webglcontextlost', () => {
@@ -414,11 +423,12 @@ function paint() {
 
 function queryFeatures(point) {
   if (!hitIds.length || !mapReady) return [];
-  return map.queryRenderedFeatures([[point.x - 4, point.y - 4], [point.x + 4, point.y + 4]], {layers: hitIds});
+  return map.queryRenderedFeatures(point).filter(feature => hitIds.includes(feature.layer.id));
 }
 
 function showFeature(event) {
   const matches = queryFeatures(event.point);
+  popup?.remove();
   if (!matches.length) return;
   const markers = matches.filter(feature => feature.properties.kind === 'location');
   const features = markers.length ? markers : matches;
@@ -441,8 +451,8 @@ function showFeature(event) {
     }
     content.append(article);
   }
-  popup?.remove();
-  popup = new maplibregl.Popup({maxWidth: '260px'}).setLngLat(event.lngLat).setDOMContent(content).addTo(map);
+  popup = new maplibregl.Popup({maxWidth: '260px', closeOnClick: false})
+    .setLngLat(event.lngLat).setDOMContent(content).addTo(map);
 }
 
 function fittingPoints(onlySelected) {
@@ -464,7 +474,10 @@ function fitMap(onlySelected, userInitiated = true) {
   const bounds = new maplibregl.LngLatBounds();
   for (const [lng, lat] of points) bounds.extend([lng, Math.max(-85, Math.min(85, lat))]);
   const padding = Math.min(64, Math.max(12, Math.floor(Math.min(map.getCanvas().clientWidth, map.getCanvas().clientHeight) / 6)));
-  map.fitBounds(bounds, {padding, maxZoom: 11, pitch: 0, bearing: 0,
+  const fitPadding = media.matches
+    ? {top: padding, bottom: padding, left: padding, right: Math.max(padding, 66)}
+    : padding;
+  map.fitBounds(bounds, {padding: fitPadding, maxZoom: 11, pitch: 0, bearing: 0,
     duration: userInitiated && !reduceMotion.matches ? 800 : 0});
 }
 
