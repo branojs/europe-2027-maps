@@ -10,7 +10,10 @@
   },
   "locationCategories": {
     "mandatory": "Mandatory destinations",
-    "overview-stop": "Overview stops"
+    "overview-stop": "Overview stops",
+    "scenic-p1": "P1 — Exceptional scenery",
+    "scenic-p2": "P2 — Desirable scenery",
+    "scenic-p3": "P3 — Opportunistic scenery"
   },
   "scenarios": [
     {
@@ -104,6 +107,23 @@
         "durationDays": null
       },
       "notes": "Planning comparison only; no fixed itinerary or approved return selection. Excludes domestic China driving, optional excursions, stops, border queues, actual traffic and delays. Car-profile estimates; border and motorhome suitability require independent checks."
+    },
+    {
+      "id": "continental-scenic-catalogue",
+      "name": "Continental scenic catalogue — no UK",
+      "status": "candidate",
+      "geojson": "routes/continental-scenic-catalogue.geojson",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "color": "#986a24",
+      "description": "167 optional scenic candidates and five mandatory cities. Point-only overview; no route sequence.",
+      "notes": "Approximate representative coordinates from preliminary catalogue, not verified access points. P1/P2/P3 are proposed priorities. No distances or driving hours.",
+      "statistics": {
+        "distanceKm": null,
+        "drivingHours": null,
+        "drivingDays": null,
+        "durationDays": null
+      }
     }
   ]
 }
