@@ -68,6 +68,24 @@
         "durationDays": null
       },
       "notes": "Revision 2: synthetic London waypoint added; not a navigable road route or approved itinerary. No route provider used."
+    },
+    {
+      "id": "osrm-publication-test",
+      "name": "OSRM publication test — Bratislava–Vienna",
+      "status": "test",
+      "description": "Actual road geometry calculated directly in ChatGPT using Pipeworx OSRM. Independent publication acceptance test.",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "calculatedAt": "2026-12-10",
+      "geojson": "routes/osrm-publication-test.geojson",
+      "color": "#09755f",
+      "statistics": {
+        "distanceKm": 78.199,
+        "drivingHours": 0.9528611111111112,
+        "drivingDays": null,
+        "durationDays": null
+      },
+      "notes": "Car-profile model estimate; excludes border queues, stops and live conditions. Not an approved expedition route."
     }
   ]
 }
