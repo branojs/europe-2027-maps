@@ -1,0 +1,612 @@
+{
+  "type": "FeatureCollection",
+  "routeData": {
+    "sources": [
+      "schematic"
+    ],
+    "attribution": "Independently authored approximate scenic destination anchors © Europe 2027 contributors; not verified navigation waypoints.",
+    "licenses": [
+      {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-168",
+        "name": "Quiraing, Skye",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Landslip escarpments, rock pinnacles and sea. Road/walk; half/day; narrow approach and parking. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.28,
+          57.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-169",
+        "name": "Old Man of Storr, Skye",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Towering rock pinnacles above sea and lochs. Moderate walk; half day; dog terrain/weather. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.18,
+          57.51
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-170",
+        "name": "Neist Point, Skye",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Sea cliffs and lighthouse headland. Short walk; half day; narrow approach. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.79,
+          57.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-171",
+        "name": "Fairy Pools and Glen Brittle, Skye",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Cascades under Cuillin peaks. Moderate walk; half day; parking. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.27,
+          57.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-172",
+        "name": "Sligachan, Skye",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Cuillin mountain skyline. Road/short walks; 2h. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.17,
+          57.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-173",
+        "name": "Kilt Rock and Mealt Falls, Skye",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Basalt sea cliffs and waterfall. Short walk; 1h. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.17,
+          57.61
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-174",
+        "name": "Elgol, Skye",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Cuillin peaks across Loch Scavaig. Road/walk; half day; narrow roads. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.1,
+          57.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-175",
+        "name": "Torridon and Beinn Eighe",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Terraced ancient sandstone peaks and lochs. Road/walk; day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.5,
+          57.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-176",
+        "name": "Loch Maree and Gairloch",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Mountain lake and coastal scenery. Road/walk; half/day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.5,
+          57.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-177",
+        "name": "Assynt, Stac Pollaidh and Loch Lurgainn",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Isolated sculptural peaks over wild lochs. Road/moderate walk; day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.21,
+          58.03
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-178",
+        "name": "Loch Assynt and Ardvreck",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Loch and mountain skyline. Road/walk; 2h. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.99,
+          58.17
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-179",
+        "name": "Achmelvich Bay",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "White sand and rocky coastal inlets. Short walk; half day; access check. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.31,
+          58.17
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-180",
+        "name": "Smoo Cave, Durness",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Sea cave and limestone chasm. Walk; 2h; northern detour, dog rules. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.72,
+          58.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-181",
+        "name": "Glencoe, Three Sisters",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Dramatic glacial valley. Road/walk; day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.98,
+          56.67
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-182",
+        "name": "Rannoch Moor and Loch Tulla",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Mountain horizons and scattered lochs. Road/short walk; half day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.76,
+          56.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-183",
+        "name": "Glen Etive",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Wild river valley and mountain walls. Road/walk; half day; narrow road. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.93,
+          56.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-184",
+        "name": "Glenfinnan and Loch Shiel",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Mountain-framed loch. Walk; half day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.43,
+          56.87
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-185",
+        "name": "Loch Lomond, west shore",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Glacial lake and wooded mountains. Road/walk; half day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.66,
+          56.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-186",
+        "name": "Loch an Eilein, Cairngorms",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Pine forest and mountain lake. Short walk; half day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.83,
+          57.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-187",
+        "name": "Loch Morlich, Cairngorms",
+        "kind": "location",
+        "category": "scenic-p3",
+        "description": "Lake and mountain backdrop. Walk; 2h. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7,
+          57.16
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-188",
+        "name": "Giant's Causeway, Northern Ireland",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Basalt columns at Atlantic shore. Walk; half day; access/dog rules. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.51,
+          55.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-189",
+        "name": "Dunluce coast, Northern Ireland",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Cliffs and dramatic coastal headland. Road/walk; 2h. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.58,
+          55.21
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-190",
+        "name": "Slieve League, Donegal",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Immense Atlantic sea cliffs. Road/shuttle/walk; half/day; access and weather. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.68,
+          54.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-191",
+        "name": "Glenveagh, Donegal",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Mountain lake and wild valley. Walk/shuttle; half day; dog rules. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.98,
+          55.04
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-192",
+        "name": "Fanad Head, Donegal",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Rocky Atlantic headland. Road/walk; half day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.63,
+          55.28
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-193",
+        "name": "Downpatrick Head, Mayo",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Atlantic sea stack and cliffs. Walk; 2h; stay back from edges. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.35,
+          54.33
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-194",
+        "name": "Doolough Valley, Mayo",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Steep wild mountain valley and lochs. Road/short walks; half day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.78,
+          53.67
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-195",
+        "name": "Connemara, Twelve Bens and Sky Road",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Rugged mountains and Atlantic bays. Road/walk; day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03,
+          53.51
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-196",
+        "name": "Killary Harbour",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Fjord-like mountain inlet. Road/walk; half day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.73,
+          53.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-197",
+        "name": "Cliffs of Moher, Clare",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Dramatic vertical coastal cliffs. Walk; half day; site rules/weather. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.43,
+          52.97
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-198",
+        "name": "Burren, limestone pavement",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Distinctive limestone karst, not ordinary flatland. Walk; half day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.03,
+          53.04
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-199",
+        "name": "Slea Head, Dingle",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Sea cliffs, islands and mountain coast. Road/walk; day; narrow road. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.47,
+          52.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-200",
+        "name": "Conor Pass, Dingle",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Glacial valley and mountain pass. Local walk/viewpoint; half day; vehicle limits check. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.21,
+          52.17
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-201",
+        "name": "Gap of Dunloe, Killarney",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Rugged mountain pass and lakes. Walk/local transport; half/day; vehicle access constraints. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.65,
+          52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-202",
+        "name": "Ladies View and Moll's Gap, Kerry",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Mountain lakes and panoramic road. Road; half day. Approximate regional anchor; not a verified access point. Conditional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.59,
+          51.97
+        ]
+      }
+    }
+  ]
+}

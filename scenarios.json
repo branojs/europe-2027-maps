@@ -252,6 +252,23 @@
         "durationDays": null
       },
       "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary."
+    },
+    {
+      "id": "british-isles-scenic-catalogue",
+      "name": "British Isles scenic catalogue — conditional",
+      "status": "candidate",
+      "description": "20 Scottish and 15 Northern Irish/Irish scenic candidates, separate from the continental catalogue. Points only.",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "geojson": "routes/british-isles-scenic-catalogue.geojson",
+      "color": "#a44868",
+      "statistics": {
+        "distanceKm": null,
+        "drivingHours": null,
+        "drivingDays": null,
+        "durationDays": null
+      },
+      "notes": "Approximate geographical anchors; P1/P2/P3 are proposed priorities; not navigation waypoints. Ireland conditional. No route selection."
     }
   ]
 }
