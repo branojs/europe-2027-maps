@@ -3,10 +3,14 @@
   "defaultScenarioId": "bratislava-bern-a",
   "referenceScenarioId": "bratislava-bern-a",
   "routeGroups": {
-    "european-circuit": "European circuit"
+    "european-circuit": "European circuit",
+    "outbound": "Outbound transit",
+    "return": "Return transit",
+    "ferry-transfer": "Ferry transfer"
   },
   "locationCategories": {
-    "mandatory": "Mandatory destinations"
+    "mandatory": "Mandatory destinations",
+    "overview-stop": "Overview stops"
   },
   "scenarios": [
     {
@@ -30,6 +34,23 @@
       "geojson": "routes/bratislava-bern-b.geojson",
       "color": "#b24629",
       "notes": "Hypothetical test data. Distances and driving times are unavailable."
+    },
+    {
+      "id": "transcontinental-test",
+      "name": "Transcontinental test",
+      "status": "test",
+      "description": "Synthetic China–Europe round trip with outbound, circuit and return sections.",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "geojson": "routes/transcontinental-test.geojson",
+      "color": "#176d58",
+      "statistics": {
+        "distanceKm": 22500,
+        "drivingHours": 360,
+        "drivingDays": 36,
+        "durationDays": 80
+      },
+      "notes": "Independently drawn schematic geometry and fictional statistics for display testing."
     }
   ]
 }
