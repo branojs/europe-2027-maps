@@ -51,6 +51,23 @@
         "durationDays": 80
       },
       "notes": "Independently drawn schematic geometry and fictional statistics for display testing. Revision 2 adds a synthetic waypoint and adjusts the schematic return line."
+    },
+    {
+      "id": "independent-acceptance",
+      "name": "Independent publishing test",
+      "status": "test",
+      "description": "Synthetic expedition-scale geometry created from the planning conversation to verify the independent publication workflow.",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "geojson": "routes/independent-acceptance.geojson",
+      "color": "#7839ad",
+      "statistics": {
+        "distanceKm": null,
+        "drivingHours": null,
+        "drivingDays": null,
+        "durationDays": null
+      },
+      "notes": "Not a navigable road route or approved itinerary. No route provider used."
     }
   ]
 }

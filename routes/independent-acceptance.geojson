@@ -1,0 +1,198 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "outbound-01",
+        "name": "Schematic westbound",
+        "kind": "route",
+        "group": "outbound",
+        "transport": "road",
+        "geometryStatus": "schematic",
+        "distanceKm": null,
+        "drivingHours": null
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            87.62,
+            43.82
+          ],
+          [
+            76.89,
+            43.24
+          ],
+          [
+            51.92,
+            47.12
+          ],
+          [
+            44.79,
+            41.72
+          ],
+          [
+            32.86,
+            39.93
+          ],
+          [
+            23.32,
+            42.7
+          ],
+          [
+            17.11,
+            48.15
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "circuit-01",
+        "name": "Schematic European circuit",
+        "kind": "route",
+        "group": "european-circuit",
+        "transport": "road",
+        "geometryStatus": "schematic",
+        "distanceKm": null,
+        "drivingHours": null
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            17.11,
+            48.15
+          ],
+          [
+            7.45,
+            46.95
+          ],
+          [
+            2.35,
+            48.86
+          ],
+          [
+            4.9,
+            52.37
+          ],
+          [
+            12.57,
+            55.68
+          ],
+          [
+            18.07,
+            59.33
+          ],
+          [
+            24.75,
+            59.44
+          ],
+          [
+            21.01,
+            52.23
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "return-01",
+        "name": "Schematic eastbound",
+        "kind": "route",
+        "group": "return",
+        "transport": "road",
+        "geometryStatus": "schematic",
+        "distanceKm": null,
+        "drivingHours": null
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.01,
+            52.23
+          ],
+          [
+            26.1,
+            44.43
+          ],
+          [
+            32.86,
+            39.93
+          ],
+          [
+            44.79,
+            41.72
+          ],
+          [
+            51.92,
+            47.12
+          ],
+          [
+            76.89,
+            43.24
+          ],
+          [
+            87.62,
+            43.82
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "west-end",
+        "name": "Paris",
+        "kind": "location",
+        "category": "overview-stop",
+        "description": "Synthetic test waypoint; not an approved stop."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.35,
+          48.86
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "north-end",
+        "name": "Stockholm",
+        "kind": "location",
+        "category": "overview-stop",
+        "description": "Synthetic test waypoint; not an approved stop."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.07,
+          59.33
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "east-end",
+        "name": "Ürümqi",
+        "kind": "location",
+        "category": "overview-stop",
+        "description": "Synthetic test waypoint; not an approved stop."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.62,
+          43.82
+        ]
+      }
+    }
+  ]
+}
