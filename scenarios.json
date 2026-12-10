@@ -7,7 +7,8 @@
     "outbound": "Outbound transit",
     "return": "Return transit",
     "ferry-transfer": "Ferry transfer",
-    "norway-extension": "Norway and Scandinavian connectors"
+    "norway-extension": "Norway and Scandinavian connectors",
+    "uk-extension": "British Isles and continental connectors"
   },
   "locationCategories": {
     "mandatory": "Mandatory destinations",
@@ -179,6 +180,78 @@
         "durationDays": null
       },
       "notes": "Major sea crossings excluded from totals; approximate sailing 2h25–3h55 and 3–4h. Road connection to Senja via Finnsnes; seasonal Andenes–Gryllefjord alternative not modeled. Local ferries/car trains may be included in OSRM connector estimates; exact access and sailing timetables unverified. Major ferry connectors are schematic straight lines, not ship tracks. Road display geometry simplified at nominal 50m; full model totals retained. No UK or Spain. Not an approved itinerary."
+    },
+    {
+      "id": "continental-core-scotland",
+      "name": "Core + Scotland",
+      "status": "candidate",
+      "description": "Hypothetical scenic comparison; Scotland via Newcastle, return via Newcastle to IJmuiden.",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "calculatedAt": "2026-12-10",
+      "geojson": "routes/continental-core-scotland.geojson",
+      "color": "#af3c65",
+      "statistics": {
+        "distanceKm": 23872.0057,
+        "drivingHours": 325.56905555555556,
+        "drivingDays": null,
+        "durationDays": null
+      },
+      "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary."
+    },
+    {
+      "id": "continental-west-norway-scotland",
+      "name": "Western Norway + Scotland",
+      "status": "candidate",
+      "description": "Hypothetical scenic comparison; Scotland via Newcastle, return via Newcastle to IJmuiden.",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "calculatedAt": "2026-12-10",
+      "geojson": "routes/continental-west-norway-scotland.geojson",
+      "color": "#236d79",
+      "statistics": {
+        "distanceKm": 26435.183400000005,
+        "drivingHours": 360.07397222222227,
+        "drivingDays": null,
+        "durationDays": null
+      },
+      "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary."
+    },
+    {
+      "id": "continental-full-norway-scotland",
+      "name": "Full Norway + Scotland",
+      "status": "candidate",
+      "description": "Hypothetical scenic comparison; Scotland via Newcastle, return via Newcastle to IJmuiden.",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "calculatedAt": "2026-12-10",
+      "geojson": "routes/continental-full-norway-scotland.geojson",
+      "color": "#994d9c",
+      "statistics": {
+        "distanceKm": 30224.227600000002,
+        "drivingHours": 413.9580833333334,
+        "drivingDays": null,
+        "durationDays": null
+      },
+      "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary."
+    },
+    {
+      "id": "continental-full-norway-ireland",
+      "name": "Full Norway + Scotland + Ireland",
+      "status": "candidate",
+      "description": "Hypothetical scenic comparison; Scotland via Newcastle, onward through Ireland and return from Rosslare to Cherbourg.",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "calculatedAt": "2026-12-10",
+      "geojson": "routes/continental-full-norway-ireland.geojson",
+      "color": "#895b24",
+      "statistics": {
+        "distanceKm": 31449.622000000003,
+        "drivingHours": 434.25319444444443,
+        "drivingDays": null,
+        "durationDays": null
+      },
+      "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary."
     }
   ]
 }
