@@ -124,6 +124,24 @@
         "drivingDays": null,
         "durationDays": null
       }
+    },
+    {
+      "id": "continental-core-scenic",
+      "name": "Continental core scenic loop",
+      "status": "candidate",
+      "description": "Hypothetical international round trip with Cappadocia, Carpathians, Tatras, all five mandatory cities, Alps, Adriatic and Greece. No UK, Norway, Spain or island excursions.",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "calculatedAt": "2026-12-10",
+      "geojson": "routes/continental-core-scenic.geojson",
+      "color": "#a75c28",
+      "statistics": {
+        "distanceKm": 21703.115100000003,
+        "drivingHours": 297.0637222222222,
+        "drivingDays": null,
+        "durationDays": null
+      },
+      "notes": "Car-profile cluster connector estimates; exact scenic roads, crossings, seasonal access and legal/pet/vehicle requirements unverified. Does not route every POI. Local vehicle ferries or car trains may be included in OSRM. Display geometry simplified at nominal 50 m tolerance; route totals from full OSRM results, not simplified geometry. Not for turn-by-turn navigation. No approved itinerary."
     }
   ]
 }
