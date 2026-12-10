@@ -5,7 +5,7 @@
       "type": "Feature",
       "properties": {
         "name": "Schematic A",
-        "version": 1
+        "version": 2
       },
       "geometry": {
         "type": "LineString",
@@ -29,6 +29,42 @@
           [
             9.18,
             47.66
+          ],
+          [
+            7.45,
+            46.95
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Schematic B",
+        "version": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            17.11,
+            48.15
+          ],
+          [
+            16.37,
+            48.21
+          ],
+          [
+            13.04,
+            47.81
+          ],
+          [
+            11.39,
+            47.27
+          ],
+          [
+            9.53,
+            47.17
           ],
           [
             7.45,
