@@ -97,7 +97,7 @@
       "name": "Baseline 2027 — core destinations",
       "status": "working",
       "description": "International round trip via approved outbound corridor, five mandatory European destinations and a conservative Schengen-only return. Optional excursions excluded.",
-      "revision": 1,
+      "revision": 2,
       "updatedAt": "2026-12-10",
       "calculatedAt": "2026-12-10",
       "geojson": "routes/baseline-2027.geojson",
@@ -105,10 +105,10 @@
       "statistics": {
         "distanceKm": 19434.879500000003,
         "drivingHours": 257.20966666666664,
-        "drivingDays": null,
-        "durationDays": null
+        "drivingDays": 42.9,
+        "durationDays": 212
       },
-      "notes": "Planning comparison only; no fixed itinerary or approved return selection. Excludes domestic China driving, optional excursions, stops, border queues, actual traffic and delays. Car-profile estimates; border and motorhome suitability require independent checks."
+      "notes": "Planning comparison only; no fixed itinerary or approved return selection. Excludes domestic China driving, optional excursions, stops, border queues, actual traffic and delays. Car-profile estimates; border and motorhome suitability require independent checks. Driving days = OSRM hours / 6 (equivalent days, not calendar driving days). Expedition duration is an illustrative equal-exploration-time comparison: 130 days outside the European circuit plus 82 days for the European circuit, using a common 190-hour discretionary activity benchmark, four workdays/week, 20% European driving uplift, 3h/week local driving, 5h/week logistics and scenario ferry allowance. Not a planned duration, deadline or legal clearance."
     },
     {
       "id": "continental-scenic-catalogue",
@@ -132,7 +132,7 @@
       "name": "Continental core scenic loop",
       "status": "candidate",
       "description": "Hypothetical international round trip with Cappadocia, Carpathians, Tatras, all five mandatory cities, Alps, Adriatic and Greece. No UK, Norway, Spain or island excursions.",
-      "revision": 1,
+      "revision": 2,
       "updatedAt": "2026-12-10",
       "calculatedAt": "2026-12-10",
       "geojson": "routes/continental-core-scenic.geojson",
@@ -140,17 +140,17 @@
       "statistics": {
         "distanceKm": 21703.115100000003,
         "drivingHours": 297.0637222222222,
-        "drivingDays": null,
-        "durationDays": null
+        "drivingDays": 49.5,
+        "durationDays": 223
       },
-      "notes": "Car-profile cluster connector estimates; exact scenic roads, crossings, seasonal access and legal/pet/vehicle requirements unverified. Does not route every POI. Local vehicle ferries or car trains may be included in OSRM. Display geometry simplified at nominal 50 m tolerance; route totals from full OSRM results, not simplified geometry. Not for turn-by-turn navigation. No approved itinerary."
+      "notes": "Car-profile cluster connector estimates; exact scenic roads, crossings, seasonal access and legal/pet/vehicle requirements unverified. Does not route every POI. Local vehicle ferries or car trains may be included in OSRM. Display geometry simplified at nominal 50 m tolerance; route totals from full OSRM results, not simplified geometry. Not for turn-by-turn navigation. No approved itinerary. Driving days = OSRM hours / 6 (equivalent days, not calendar driving days). Expedition duration is an illustrative equal-exploration-time comparison: 130 days outside the European circuit plus 93 days for the European circuit, using a common 190-hour discretionary activity benchmark, four workdays/week, 20% European driving uplift, 3h/week local driving, 5h/week logistics and scenario ferry allowance. Not a planned duration, deadline or legal clearance."
     },
     {
       "id": "continental-west-norway",
       "name": "Continental + western Norway",
       "status": "candidate",
       "description": "Core scenic loop plus western Norwegian fjords, Denmark entry ferry and Oslo–Kiel return ferry.",
-      "revision": 1,
+      "revision": 2,
       "updatedAt": "2026-12-10",
       "calculatedAt": "2026-12-10",
       "geojson": "routes/continental-west-norway.geojson",
@@ -158,17 +158,17 @@
       "statistics": {
         "distanceKm": 24383.176600000006,
         "drivingHours": 332.56302777777785,
-        "drivingDays": null,
-        "durationDays": null
+        "drivingDays": 55.4,
+        "durationDays": 239
       },
-      "notes": "Major sea crossings excluded from totals; approximate sailing 2h25–3h55 and 20h. Local ferries/car trains may be included in OSRM connector estimates; exact access and sailing timetables unverified. Major ferry connectors are schematic straight lines, not ship tracks. Road display geometry simplified at nominal 50m; full model totals retained. No UK or Spain. Not an approved itinerary."
+      "notes": "Major sea crossings excluded from totals; approximate sailing 2h25–3h55 and 20h. Local ferries/car trains may be included in OSRM connector estimates; exact access and sailing timetables unverified. Major ferry connectors are schematic straight lines, not ship tracks. Road display geometry simplified at nominal 50m; full model totals retained. No UK or Spain. Not an approved itinerary. Driving days = OSRM hours / 6 (equivalent days, not calendar driving days). Expedition duration is an illustrative equal-exploration-time comparison: 130 days outside the European circuit plus 109 days for the European circuit, using a common 190-hour discretionary activity benchmark, four workdays/week, 20% European driving uplift, 3h/week local driving, 5h/week logistics and scenario ferry allowance. Not a planned duration, deadline or legal clearance."
     },
     {
       "id": "continental-full-norway",
       "name": "Continental + full Norway (Lofoten and Senja)",
       "status": "candidate",
       "description": "Core scenic loop plus western fjords, Bodø–Moskenes ferry, Lofoten, Senja and return via Sweden and Denmark.",
-      "revision": 1,
+      "revision": 2,
       "updatedAt": "2026-12-10",
       "calculatedAt": "2026-12-10",
       "geojson": "routes/continental-full-norway.geojson",
@@ -176,17 +176,17 @@
       "statistics": {
         "distanceKm": 28161.280400000003,
         "drivingHours": 386.3558611111112,
-        "drivingDays": null,
-        "durationDays": null
+        "drivingDays": 64.4,
+        "durationDays": 256
       },
-      "notes": "Major sea crossings excluded from totals; approximate sailing 2h25–3h55 and 3–4h. Road connection to Senja via Finnsnes; seasonal Andenes–Gryllefjord alternative not modeled. Local ferries/car trains may be included in OSRM connector estimates; exact access and sailing timetables unverified. Major ferry connectors are schematic straight lines, not ship tracks. Road display geometry simplified at nominal 50m; full model totals retained. No UK or Spain. Not an approved itinerary."
+      "notes": "Major sea crossings excluded from totals; approximate sailing 2h25–3h55 and 3–4h. Road connection to Senja via Finnsnes; seasonal Andenes–Gryllefjord alternative not modeled. Local ferries/car trains may be included in OSRM connector estimates; exact access and sailing timetables unverified. Major ferry connectors are schematic straight lines, not ship tracks. Road display geometry simplified at nominal 50m; full model totals retained. No UK or Spain. Not an approved itinerary. Driving days = OSRM hours / 6 (equivalent days, not calendar driving days). Expedition duration is an illustrative equal-exploration-time comparison: 130 days outside the European circuit plus 126 days for the European circuit, using a common 190-hour discretionary activity benchmark, four workdays/week, 20% European driving uplift, 3h/week local driving, 5h/week logistics and scenario ferry allowance. Not a planned duration, deadline or legal clearance."
     },
     {
       "id": "continental-core-scotland",
       "name": "Core + Scotland",
       "status": "candidate",
       "description": "Hypothetical scenic comparison; Scotland via Newcastle, return via Newcastle to IJmuiden.",
-      "revision": 1,
+      "revision": 2,
       "updatedAt": "2026-12-10",
       "calculatedAt": "2026-12-10",
       "geojson": "routes/continental-core-scotland.geojson",
@@ -194,17 +194,17 @@
       "statistics": {
         "distanceKm": 23872.0057,
         "drivingHours": 325.56905555555556,
-        "drivingDays": null,
-        "durationDays": null
+        "drivingDays": 54.3,
+        "durationDays": 237
       },
-      "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary."
+      "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary. Driving days = OSRM hours / 6 (equivalent days, not calendar driving days). Expedition duration is an illustrative equal-exploration-time comparison: 130 days outside the European circuit plus 107 days for the European circuit, using a common 190-hour discretionary activity benchmark, four workdays/week, 20% European driving uplift, 3h/week local driving, 5h/week logistics and scenario ferry allowance. Not a planned duration, deadline or legal clearance."
     },
     {
       "id": "continental-west-norway-scotland",
       "name": "Western Norway + Scotland",
       "status": "candidate",
       "description": "Hypothetical scenic comparison; Scotland via Newcastle, return via Newcastle to IJmuiden.",
-      "revision": 1,
+      "revision": 2,
       "updatedAt": "2026-12-10",
       "calculatedAt": "2026-12-10",
       "geojson": "routes/continental-west-norway-scotland.geojson",
@@ -212,17 +212,17 @@
       "statistics": {
         "distanceKm": 26435.183400000005,
         "drivingHours": 360.07397222222227,
-        "drivingDays": null,
-        "durationDays": null
+        "drivingDays": 60,
+        "durationDays": 253
       },
-      "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary."
+      "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary. Driving days = OSRM hours / 6 (equivalent days, not calendar driving days). Expedition duration is an illustrative equal-exploration-time comparison: 130 days outside the European circuit plus 123 days for the European circuit, using a common 190-hour discretionary activity benchmark, four workdays/week, 20% European driving uplift, 3h/week local driving, 5h/week logistics and scenario ferry allowance. Not a planned duration, deadline or legal clearance."
     },
     {
       "id": "continental-full-norway-scotland",
       "name": "Full Norway + Scotland",
       "status": "candidate",
       "description": "Hypothetical scenic comparison; Scotland via Newcastle, return via Newcastle to IJmuiden.",
-      "revision": 1,
+      "revision": 2,
       "updatedAt": "2026-12-10",
       "calculatedAt": "2026-12-10",
       "geojson": "routes/continental-full-norway-scotland.geojson",
@@ -230,17 +230,17 @@
       "statistics": {
         "distanceKm": 30224.227600000002,
         "drivingHours": 413.9580833333334,
-        "drivingDays": null,
-        "durationDays": null
+        "drivingDays": 69,
+        "durationDays": 270
       },
-      "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary."
+      "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary. Driving days = OSRM hours / 6 (equivalent days, not calendar driving days). Expedition duration is an illustrative equal-exploration-time comparison: 130 days outside the European circuit plus 140 days for the European circuit, using a common 190-hour discretionary activity benchmark, four workdays/week, 20% European driving uplift, 3h/week local driving, 5h/week logistics and scenario ferry allowance. Not a planned duration, deadline or legal clearance."
     },
     {
       "id": "continental-full-norway-ireland",
       "name": "Full Norway + Scotland + Ireland",
       "status": "candidate",
       "description": "Hypothetical scenic comparison; Scotland via Newcastle, onward through Ireland and return from Rosslare to Cherbourg.",
-      "revision": 1,
+      "revision": 2,
       "updatedAt": "2026-12-10",
       "calculatedAt": "2026-12-10",
       "geojson": "routes/continental-full-norway-ireland.geojson",
@@ -248,10 +248,10 @@
       "statistics": {
         "distanceKm": 31449.622000000003,
         "drivingHours": 434.25319444444443,
-        "drivingDays": null,
-        "durationDays": null
+        "drivingDays": 72.4,
+        "durationDays": 279
       },
-      "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary."
+      "notes": "Major ferry times excluded from totals; schematic straight sea links. Road display simplified to nominal 50m. Actual vehicle access, immigration, dog documents, insurance, ferry schedules and exact narrow roads not yet verified. No Spain or Iceland. Not an approved itinerary. Driving days = OSRM hours / 6 (equivalent days, not calendar driving days). Expedition duration is an illustrative equal-exploration-time comparison: 130 days outside the European circuit plus 149 days for the European circuit, using a common 190-hour discretionary activity benchmark, four workdays/week, 20% European driving uplift, 3h/week local driving, 5h/week logistics and scenario ferry allowance. Not a planned duration, deadline or legal clearance. This exceeds approximately nine months with the assumed transit time; shorten the route or compress transit, subject to actual calendar limit."
     },
     {
       "id": "british-isles-scenic-catalogue",
