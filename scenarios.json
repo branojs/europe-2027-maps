@@ -6,7 +6,8 @@
     "european-circuit": "European circuit",
     "outbound": "Outbound transit",
     "return": "Return transit",
-    "ferry-transfer": "Ferry transfer"
+    "ferry-transfer": "Ferry transfer",
+    "norway-extension": "Norway and Scandinavian connectors"
   },
   "locationCategories": {
     "mandatory": "Mandatory destinations",
@@ -142,6 +143,42 @@
         "durationDays": null
       },
       "notes": "Car-profile cluster connector estimates; exact scenic roads, crossings, seasonal access and legal/pet/vehicle requirements unverified. Does not route every POI. Local vehicle ferries or car trains may be included in OSRM. Display geometry simplified at nominal 50 m tolerance; route totals from full OSRM results, not simplified geometry. Not for turn-by-turn navigation. No approved itinerary."
+    },
+    {
+      "id": "continental-west-norway",
+      "name": "Continental + western Norway",
+      "status": "candidate",
+      "description": "Core scenic loop plus western Norwegian fjords, Denmark entry ferry and Oslo–Kiel return ferry.",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "calculatedAt": "2026-12-10",
+      "geojson": "routes/continental-west-norway.geojson",
+      "color": "#2466a5",
+      "statistics": {
+        "distanceKm": 24383.176600000006,
+        "drivingHours": 332.56302777777785,
+        "drivingDays": null,
+        "durationDays": null
+      },
+      "notes": "Major sea crossings excluded from totals; approximate sailing 2h25–3h55 and 20h. Local ferries/car trains may be included in OSRM connector estimates; exact access and sailing timetables unverified. Major ferry connectors are schematic straight lines, not ship tracks. Road display geometry simplified at nominal 50m; full model totals retained. No UK or Spain. Not an approved itinerary."
+    },
+    {
+      "id": "continental-full-norway",
+      "name": "Continental + full Norway (Lofoten and Senja)",
+      "status": "candidate",
+      "description": "Core scenic loop plus western fjords, Bodø–Moskenes ferry, Lofoten, Senja and return via Sweden and Denmark.",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "calculatedAt": "2026-12-10",
+      "geojson": "routes/continental-full-norway.geojson",
+      "color": "#813fa1",
+      "statistics": {
+        "distanceKm": 28161.280400000003,
+        "drivingHours": 386.3558611111112,
+        "drivingDays": null,
+        "durationDays": null
+      },
+      "notes": "Major sea crossings excluded from totals; approximate sailing 2h25–3h55 and 3–4h. Road connection to Senja via Finnsnes; seasonal Andenes–Gryllefjord alternative not modeled. Local ferries/car trains may be included in OSRM connector estimates; exact access and sailing timetables unverified. Major ferry connectors are schematic straight lines, not ship tracks. Road display geometry simplified at nominal 50m; full model totals retained. No UK or Spain. Not an approved itinerary."
     }
   ]
 }
