@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "defaultScenarioId": "bratislava-bern-a",
-  "referenceScenarioId": "bratislava-bern-a",
+  "defaultScenarioId": "baseline-2027",
+  "referenceScenarioId": "baseline-2027",
   "routeGroups": {
     "european-circuit": "European circuit",
     "outbound": "Outbound transit",
@@ -16,7 +16,7 @@
     {
       "id": "bratislava-bern-a",
       "name": "Bratislava–Bern A",
-      "status": "test",
+      "status": "archived",
       "description": "Schematic comparison via Munich and St. Gallen.",
       "revision": 2,
       "updatedAt": "2026-12-10",
@@ -27,7 +27,7 @@
     {
       "id": "bratislava-bern-b",
       "name": "Bratislava–Bern B",
-      "status": "test",
+      "status": "archived",
       "description": "Schematic comparison via Innsbruck and the Alps.",
       "revision": 2,
       "updatedAt": "2026-12-10",
@@ -38,7 +38,7 @@
     {
       "id": "transcontinental-test",
       "name": "Transcontinental test",
-      "status": "test",
+      "status": "archived",
       "description": "Synthetic China–Europe round trip with outbound, circuit and return sections.",
       "revision": 2,
       "updatedAt": "2026-12-10",
@@ -55,7 +55,7 @@
     {
       "id": "independent-acceptance",
       "name": "Independent publishing test",
-      "status": "test",
+      "status": "archived",
       "description": "Synthetic expedition-scale geometry created from the planning conversation to verify the independent publication workflow.",
       "revision": 2,
       "updatedAt": "2026-12-10",
@@ -72,7 +72,7 @@
     {
       "id": "osrm-publication-test",
       "name": "OSRM publication test — Bratislava–Vienna",
-      "status": "test",
+      "status": "archived",
       "description": "Actual road geometry calculated directly in ChatGPT using Pipeworx OSRM. Independent publication acceptance test.",
       "revision": 1,
       "updatedAt": "2026-12-10",
@@ -86,6 +86,24 @@
         "durationDays": null
       },
       "notes": "Car-profile model estimate; excludes border queues, stops and live conditions. Not an approved expedition route."
+    },
+    {
+      "id": "baseline-2027",
+      "name": "Baseline 2027 — core destinations",
+      "status": "working",
+      "description": "International round trip via approved outbound corridor, five mandatory European destinations and a conservative Schengen-only return. Optional excursions excluded.",
+      "revision": 1,
+      "updatedAt": "2026-12-10",
+      "calculatedAt": "2026-12-10",
+      "geojson": "routes/baseline-2027.geojson",
+      "color": "#176d58",
+      "statistics": {
+        "distanceKm": 19434.879500000003,
+        "drivingHours": 257.20966666666664,
+        "drivingDays": null,
+        "durationDays": null
+      },
+      "notes": "Planning comparison only; no fixed itinerary or approved return selection. Excludes domestic China driving, optional excursions, stops, border queues, actual traffic and delays. Car-profile estimates; border and motorhome suitability require independent checks."
     }
   ]
 }
