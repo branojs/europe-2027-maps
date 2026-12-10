@@ -29,6 +29,8 @@ const units = [['distanceKm', 'Distance', 'km'], ['drivingHours', 'Estimated dri
 const number = new Intl.NumberFormat(undefined, {maximumFractionDigits: 2});
 const signed = new Intl.NumberFormat(undefined, {maximumFractionDigits: 1, signDisplay: 'exceptZero'});
 const format = (value, unit) => value == null ? 'Unavailable' : `${number.format(value)} ${unit}`;
+const monthNumber = new Intl.NumberFormat(undefined, {minimumFractionDigits: 1, maximumFractionDigits: 1});
+const formatExpeditionDuration = days => days == null ? 'Unavailable' : `${format(days, 'days')} (≈ ${monthNumber.format(days / (365.2425 / 12))} months)`;
 const humanize = id => id.charAt(0).toUpperCase() + id.slice(1).replaceAll('-', ' ');
 const collection = features => ({type: 'FeatureCollection', features});
 
@@ -210,7 +212,8 @@ function renderStats() {
   const list = create('dl', null, 'stats-grid');
   for (const [field, label, unit] of units) {
     const item = create('div');
-    item.append(create('dt', label), create('dd', format(selected.statistics[field], unit)));
+    const value = selected.statistics[field];
+    item.append(create('dt', label), create('dd', field === 'durationDays' ? formatExpeditionDuration(value) : format(value, unit)));
     list.append(item);
   }
   panel.append(list);
