@@ -20,7 +20,7 @@
         "name": "Gergeti Trinity Church viewpoint, Stepantsminda",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Mount Kazbek and dramatic valley. Road/short walk; half day; steep access. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Mount Kazbek and dramatic valley. Road/short walk; half day; steep access. Steep church road; walk/local transport if necessary. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -36,8 +36,8 @@
         "id": "sc-002",
         "name": "Truso Valley, Kobi",
         "kind": "location",
-        "category": "scenic-p1",
-        "description": "Travertine springs and mineral streams. Local 4WD/walk; day; border checks. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p2",
+        "description": "Travertine springs and mineral streams. Local 4WD/walk; day; border checks. Local-road suitability and border access check; travertines overlap Chinese landscapes. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -54,7 +54,7 @@
         "name": "Juta, Sno Valley",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Chaukhi spires. Walk; day; access road check. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Chaukhi spires. Walk; day; access road check. Narrow/gravel approach; rental restrictions are not a legal ban on privately owned vehicles. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -71,7 +71,7 @@
         "name": "Gudauri Friendship Monument",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Huge gorge panorama. Road; 1–2 h. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Huge gorge panorama. Road; 1–2 h. Include Jvari Pass travertines and Dariali Gorge. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -88,7 +88,7 @@
         "name": "Ushguli, Svaneti",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Shkhara and medieval towers. Road/local 4WD; day; road condition. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Shkhara and medieval towers. Road/local 4WD; day; road condition. Recent reports describe paved/concrete approach; seasonal snow, rockfall, narrow sections and roadworks remain possible. No blanket 4WD requirement. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -105,7 +105,7 @@
         "name": "Chalaadi Glacier trail, Mestia",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Glacial gorge. Moderate walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Glacial gorge. Moderate walk; half day. Koruldi lakes optional strenuous hike/local 4WD; confirm dog carriage and trail. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -121,8 +121,8 @@
         "id": "sc-007",
         "name": "Okatse Canyon, Gordi",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Limestone chasm and walkway. Walk; half day; dog/access rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Limestone chasm and walkway. Walk; half day; dog/access rules. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -138,8 +138,8 @@
         "id": "sc-008",
         "name": "Vashlovani, Pantishara gorge",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Eroded arid badlands. 4WD/local guide; 1–2 days; permit and clearance. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Eroded arid badlands. 4WD/local guide; 1–2 days; permit and clearance. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -156,7 +156,7 @@
         "name": "Martvili Canyon",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Emerald water and limestone. Short walk/boat; 2–3 h; dog check. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Emerald water and limestone. Short walk/boat; 2–3 h; dog check. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -173,7 +173,7 @@
         "name": "Göreme, Red and Rose valleys",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Tuff ridges and fairy chimneys. Short/moderate walks; 1–2 days. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Tuff ridges and fairy chimneys. Short/moderate walks; 1–2 days. Dawn balloon photography weather-dependent. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -189,8 +189,8 @@
         "id": "sc-011",
         "name": "Paşabağ and Zelve",
         "kind": "location",
-        "category": "scenic-p1",
-        "description": "Sculptural volcanic formations. Short walks; half day; site dog rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p2",
+        "description": "Sculptural volcanic formations. Short walks; half day; site dog rules. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -207,7 +207,7 @@
         "name": "Uçhisar and Pigeon Valley",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Layered rock towers. Short walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Layered rock towers. Short walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -223,8 +223,8 @@
         "id": "sc-013",
         "name": "Ihlara Valley, Belisırma",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Deep volcanic canyon. Walk; half/full day; stairs. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Deep volcanic canyon. Walk; half/full day; stairs. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -241,7 +241,7 @@
         "name": "Afyon Phrygian Valley, Ayazini",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Eroded tuff and rock-cut landscape. Road/short walk; day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Eroded tuff and rock-cut landscape. Road/short walk; day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -258,7 +258,7 @@
         "name": "Fırtına Valley, Çamlıhemşin",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Rainforest-like mountain valley. Road; half/day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Rainforest-like mountain valley. Road; half/day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -275,7 +275,7 @@
         "name": "Pokut plateau, Kaçkar",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Cloud seas and high meadows. Local 4WD; half/day; steep rough road. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Cloud seas and high meadows. Local 4WD; half/day; steep rough road. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -291,8 +291,8 @@
         "id": "sc-017",
         "name": "Pamukkale travertines",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "White mineral terraces. Walk; half day; dog rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "White mineral terraces. Walk; half day; dog rules. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -308,8 +308,8 @@
         "id": "sc-018",
         "name": "Saklıkent Gorge",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Narrow towering canyon. Walk; half day; water and dog access. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Narrow towering canyon. Walk; half day; water and dog access. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -326,7 +326,7 @@
         "name": "Lake Salda, Yeşilova",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Pale mineral shore and blue lake. Road/short walk; half day; protected shore. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Pale mineral shore and blue lake. Road/short walk; half day; protected shore. Audit reports viewing/boardwalk restrictions and vehicle exclusion at shore; verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -342,8 +342,8 @@
         "id": "sc-020",
         "name": "Köprülü Canyon, Antalya",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Turquoise river and rock walls. Road/short walk; day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Turquoise river and rock walls. Road/short walk; day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -360,7 +360,7 @@
         "name": "Yedigöller National Park",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Forest lakes and autumn reflections. Road/walk; half day; seasonal road. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Forest lakes and autumn reflections. Road/walk; half day; seasonal road. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -377,7 +377,7 @@
         "name": "Belogradchik Rocks",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Red sandstone pinnacles. Road/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Red sandstone pinnacles. Road/walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -394,7 +394,7 @@
         "name": "Seven Rila Lakes, Panichishte",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Terraced glacial lakes. Lift + moderate hike; day; dog check. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Terraced glacial lakes. Lift + moderate hike; day; dog check. Verify dog access to lift and park trails. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -411,7 +411,7 @@
         "name": "Pirin, Vihren hut and Banderishka valley",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Marble and granite alpine basin. Road/short hike; day; parking restrictions. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Marble and granite alpine basin. Road/short hike; day; parking restrictions. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -428,7 +428,7 @@
         "name": "Trigrad Gorge",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Narrow Rhodope limestone gorge. Road; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Narrow Rhodope limestone gorge. Road; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -444,8 +444,8 @@
         "id": "sc-026",
         "name": "Wonderful Bridges, Rhodopes",
         "kind": "location",
-        "category": "scenic-p3",
-        "description": "Natural marble arches. Road/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p2",
+        "description": "Natural marble arches. Road/walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -462,7 +462,7 @@
         "name": "Prohodna Cave, Karlukovo",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Huge cave openings. Short walk; 1–2 h. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Huge cave openings. Short walk; 1–2 h. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -479,7 +479,7 @@
         "name": "Transfăgărășan and Bâlea Lake",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Serpentine road and glacial basin. Road; day; snow closure. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Serpentine road and glacial basin. Road; day; snow closure. 2026 high section opened 12 June, daytime 07:00–21:00; 2027 unconfirmed. Bears roadside. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -496,7 +496,7 @@
         "name": "Transalpina, Urdele Pass",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Open high mountain road. Road; day; seasonal opening. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Open high mountain road. Road; day; seasonal opening. 3.5 t limit, if in force, does not exclude a vehicle below that limit on registration alone; check operating weight and seasonal limits. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -513,7 +513,7 @@
         "name": "Bicaz Gorge and Lacul Roșu",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Vertical cliffs and mountain lake. Road/short walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Vertical cliffs and mountain lake. Road/short walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -530,7 +530,7 @@
         "name": "Piatra Craiului, Zărnești Gorge",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Limestone ridge and ravine. Walk; half/day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Limestone ridge and ravine. Walk; half/day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -547,7 +547,7 @@
         "name": "Bucegi, Padina and Bolboci Lake",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "High plateau and escarpments. Road/walk; day; access check. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "High plateau and escarpments. Road/walk; day; access check. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -564,7 +564,7 @@
         "name": "Retezat, Râușor",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Wild alpine peaks. Moderate hike; day; trail dog rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Wild alpine peaks. Moderate hike; day; trail dog rules. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -581,7 +581,7 @@
         "name": "Štrbské Pleso",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Tatra peaks reflected in lake. Short walk; 2–3 h. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Tatra peaks reflected in lake. Short walk; 2–3 h. TANAP limited dog-route network; verify exact loop, leash/muzzle. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -598,7 +598,7 @@
         "name": "Skalnaté Pleso, Tatranská Lomnica",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "High Tatra amphitheatre. Lift/walk; half day; dog rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "High Tatra amphitheatre. Lift/walk; half day; dog rules. Dog route and lift permission unverified. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -614,8 +614,8 @@
         "id": "sc-036",
         "name": "Hrebienok and Studený potok waterfalls",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Forest cascades and granite. Walk/funicular; half day; dog rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Forest cascades and granite. Walk/funicular; half day; dog rules. Audit reports dog access via asphalt road to Hrebienok only; verify exact trail. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -632,7 +632,7 @@
         "name": "Suchá Belá, Slovak Paradise",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Slot gorge and ladders. Moderate hike; half/day; unsuitable with Whisky; alternate viewpoint. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Slot gorge and ladders. Moderate hike; half/day; unsuitable with the dog; alternate viewpoint. RESTRICTED FOR JOINT VISIT: ladders unsuitable for dachshund; use Tomášovský alternative if permitted. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -649,7 +649,7 @@
         "name": "Pieniny, Dunajec Gorge",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Limestone cliffs beside river. Walk/boat; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Limestone cliffs beside river. Walk/boat; half day. Verify dog carriage on rafts and both banks. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -665,8 +665,8 @@
         "id": "sc-039",
         "name": "Roháče, Zuberec",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Western Tatra alpine lakes. Moderate/long hike; day; dog rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Western Tatra alpine lakes. Moderate/long hike; day; dog rules. High-route dog restrictions; verify permitted route. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -683,7 +683,7 @@
         "name": "Jánošíkove diery, Terchová",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Gorges and cascades. Walk; half day; ladders/dog. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Gorges and cascades. Walk; half day; ladders/dog. Ladders: check safe alternative route. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -700,7 +700,7 @@
         "name": "Morskie Oko, Poland",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Iconic Tatra lake. Long approach walk; day; dogs generally excluded in park, verify. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Iconic Tatra lake. Long approach walk; day; dogs generally excluded in park, verify. RESTRICTED FOR JOINT VISIT: dogs prohibited on Morskie Oko trail; reference only. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -716,8 +716,8 @@
         "id": "sc-042",
         "name": "Adršpach rock town, Czechia",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Sandstone towers and corridors. Walk; half day; booking/dog check. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Sandstone towers and corridors. Walk; half day; booking/dog check. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -734,7 +734,7 @@
         "name": "Bastei, Saxon Switzerland, Germany",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Sandstone spires and Elbe gorge. Short walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Sandstone spires and Elbe gorge. Short walk; half day. Czech-side arch separate marker; verify fire-affected trails. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -751,7 +751,7 @@
         "name": "Königssee and Jenner, Germany",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Steep fjord-like Alpine lake. Boat/lift/short walks; day; dog rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Steep fjord-like Alpine lake. Boat/lift/short walks; day; dog rules. Audit reports muzzle and fare on Königssee boats, leash on Jennerbahn; verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -768,7 +768,7 @@
         "name": "Partnachklamm, Garmisch-Partenkirchen",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Narrow gorge. Walk; half day; dog rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Narrow gorge. Walk; half day; dog rules. Distinct from Eibsee; separate marker. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -785,7 +785,7 @@
         "name": "Grossglockner High Alpine Road",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Glaciers and immense Alpine road panoramas. Road; day; toll and snow. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Glaciers and immense Alpine road panoramas. Road; day; toll and snow. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -802,7 +802,7 @@
         "name": "Krimml Waterfalls",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Large stepped cascades. Walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Large stepped cascades. Walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -818,8 +818,8 @@
         "id": "sc-048",
         "name": "Nockalmstraße",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Rolling alpine mountains and hairpins. Road; half/day; toll. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Rolling alpine mountains and hairpins. Road; half/day; toll. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -835,8 +835,8 @@
         "id": "sc-049",
         "name": "Malta High Alpine Road, Kölnbrein",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Waterfalls, dam and granite mountains. Road; half/day; toll. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Waterfalls, dam and granite mountains. Road; half/day; toll. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -853,7 +853,7 @@
         "name": "Timmelsjoch",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "High border pass and rocky vistas. Road; half day; restrictions/toll. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "High border pass and rocky vistas. Road; half day; restrictions/toll. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -870,7 +870,7 @@
         "name": "Gosausee",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Dachstein reflection. Short walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Dachstein reflection. Short walk; half day. Optional Dachstein 5 Fingers; verify lift and dog access. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -886,8 +886,8 @@
         "id": "sc-052",
         "name": "Silvretta High Alpine Road, Bielerhöhe",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "High reservoir and peaks. Road; day; verify reopening and vehicle rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "High reservoir and peaks. Road; day; verify reopening and vehicle rules. Not through route in 2027: Vorarlberg side expected closed until 2030; eastern access from Galtür in open season. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -904,7 +904,7 @@
         "name": "Soča River, Velika Korita",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Turquoise water in narrow white rock gorge. Short walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Turquoise water in narrow white rock gorge. Short walk; half day. Kozjak falls optional; verify dog/access. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -921,7 +921,7 @@
         "name": "Vršič Pass",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Julian Alps switchbacks. Road; half/day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Julian Alps switchbacks. Road; half/day. Summit barrier/parking regime reported; check current arrangements. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -938,7 +938,7 @@
         "name": "Mangart Saddle",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "High dramatic mountain road. Conditional local transport; half/day; narrow road and restrictions. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "High dramatic mountain road. Conditional local transport; half/day; narrow road and restrictions. VEHICLE RESTRICTED: >2.2 m prohibited except organised public transport; vehicles exceeding this limit are excluded. Summer B1 bus reported; verify 2027 service/dog. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -954,8 +954,8 @@
         "id": "sc-056",
         "name": "Lake Bohinj and Savica",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Glacial lake beneath Triglav mountains. Short walk; day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Glacial lake beneath Triglav mountains. Short walk; day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -972,7 +972,7 @@
         "name": "Lake Bled, Ojstrica viewpoint",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Iconic lake and mountain backdrop. Short steep walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Iconic lake and mountain backdrop. Short steep walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -989,7 +989,7 @@
         "name": "Logar Valley and Solčava Panoramic Road",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Alpine valley and farm panoramas. Road/walk; day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Alpine valley and farm panoramas. Road/walk; day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1006,7 +1006,7 @@
         "name": "Peričnik Waterfall, Mojstrana",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Waterfall under overhang. Short walk; 2 h. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Waterfall under overhang. Short walk; 2 h. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1023,7 +1023,7 @@
         "name": "Passo Giau",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Jagged limestone towers above winding road. Road/short walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Jagged limestone towers above winding road. Road/short walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1040,7 +1040,7 @@
         "name": "Tre Cime di Lavaredo, Rifugio Auronzo area",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Iconic three spires. Shuttle/road subject to limits; moderate hike; day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Iconic three spires. Shuttle/road subject to limits; moderate hike; day. Municipal parking reservation; RV accepted in current regime; 2027 fee/slot/size verify. Cadini exposed trail optional; assess dog safety. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1057,7 +1057,7 @@
         "name": "Seceda, Ortisei",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Blade-like tilted ridge. Lift/walk; half/day; dog policy. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Blade-like tilted ridge. Lift/walk; half/day; dog policy. Audit reports lift booking and private trail fee in 2026; verify exact 2027 arrangements. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1074,7 +1074,7 @@
         "name": "Val di Funes, Santa Maddalena",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Odle spires above meadows. Short walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Odle spires above meadows. Short walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1091,7 +1091,7 @@
         "name": "Alpe di Siusi / Seiser Alm",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Rolling meadows beneath Sassolungo. Lift/shuttle; day; private vehicle limits. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Rolling meadows beneath Sassolungo. Lift/shuttle; day; private vehicle limits. Access/parking controls; seasonal reservation verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1108,7 +1108,7 @@
         "name": "Passo Sella",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Sassolungo and Sella massif. Road/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Sassolungo and Sella massif. Road/walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1125,7 +1125,7 @@
         "name": "Passo Gardena",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "High rock amphitheatre. Road; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "High rock amphitheatre. Road; half day. 2027 ZTL not finalized; autumn 2026 digital pilot without traffic restrictions; verify final regulation. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1141,8 +1141,8 @@
         "id": "sc-067",
         "name": "Lago di Braies",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Turquoise alpine lake. Short walk; half day; seasonal access/reservation. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Turquoise alpine lake. Short walk; half day; seasonal access/reservation. 2026 traffic regulation 1 July–15 September; advance booking where applicable; verify 2027. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1158,8 +1158,8 @@
         "id": "sc-068",
         "name": "Lago di Carezza",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Latemar reflections. Short walk; 1–2 h. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Latemar reflections. Short walk; 1–2 h. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1176,7 +1176,7 @@
         "name": "Cinque Torri, Cortina",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Rock towers and meadows. Lift/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Rock towers and meadows. Lift/walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1193,7 +1193,7 @@
         "name": "Passo Falzarego and Lagazuoi",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Massive limestone ramparts. Road/lift; half/day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Massive limestone ramparts. Road/lift; half/day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1210,7 +1210,7 @@
         "name": "Stelvio Pass",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Hairpins and glaciers. Road; day; narrow turns, seasonal. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Hairpins and glaciers. Road; day; narrow turns, seasonal. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1227,7 +1227,7 @@
         "name": "Val Ferret, Courmayeur",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Mont Blanc's Italian face. Shuttle/walk; day; seasonal traffic controls. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Mont Blanc's Italian face. Shuttle/walk; day; seasonal traffic controls. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1244,7 +1244,7 @@
         "name": "Lago di Resia, South Tyrol",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Submerged tower and peaks. Road/short walk; 1–2 h. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Submerged tower and peaks. Road/short walk; 1–2 h. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1261,7 +1261,7 @@
         "name": "Lauterbrunnen Valley",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Sheer cliffs and hanging waterfalls. Road/short walk; half/day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Sheer cliffs and hanging waterfalls. Road/short walk; half/day. Mürren/Gimmelwald car-free balcony outings; dog transport verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1278,7 +1278,7 @@
         "name": "Grindelwald First and Bachalpsee",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Eiger views and mountain lake. Lift/moderate walk; day; dog rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Eiger views and mountain lake. Lift/moderate walk; day; dog rules. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1295,7 +1295,7 @@
         "name": "Aletsch Glacier, Bettmerhorn",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Vast ice river. Lift/short walk; half/day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Vast ice river. Lift/short walk; half/day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1312,7 +1312,7 @@
         "name": "Matterhorn viewpoint, Gornergrat",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Iconic mountain and glaciers. Train from car-free Zermatt; day; dog fare. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Iconic mountain and glaciers. Train from car-free Zermatt; day; dog fare. Riffelsee/Five Lakes optional; park Täsch; dog transport verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1329,7 +1329,7 @@
         "name": "Oeschinensee, Kandersteg",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Lake beneath towering cliffs. Lift/walk; half/day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Lake beneath towering cliffs. Lift/walk; half/day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1346,7 +1346,7 @@
         "name": "Grimsel Pass",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Granite and reservoirs. Road; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Granite and reservoirs. Road; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1363,7 +1363,7 @@
         "name": "Furka Pass, Rhône Glacier",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Glacier and high road. Road/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Glacier and high road. Road/walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1380,7 +1380,7 @@
         "name": "Susten Pass",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Glaciers, tunnels and mountain views. Road; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Glaciers, tunnels and mountain views. Road; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1397,7 +1397,7 @@
         "name": "Engstlenalp, Hasliberg area",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Quiet high valley and lake. Road/walk; half day; road limits. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Quiet high valley and lake. Road/walk; half day; road limits. Seasonal/private road regime verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1414,7 +1414,7 @@
         "name": "Seealpsee, Appenzell",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Limestone walls and lake. Moderate walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Limestone walls and lake. Moderate walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1431,7 +1431,7 @@
         "name": "Bernina Pass and Lago Bianco",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "White lake and glacial mountains. Road; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "White lake and glacial mountains. Road; half day. Morteratsch glacier walk and Diavolezza optional; lift/dog conditions verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1448,7 +1448,7 @@
         "name": "Creux du Van",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Huge limestone amphitheatre. Road/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Huge limestone amphitheatre. Road/walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1465,7 +1465,7 @@
         "name": "Aiguille du Midi, Chamonix",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Mont Blanc granite spires and glaciers. Cable car; half day; dogs generally excluded, verify. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Mont Blanc granite spires and glaciers. Cable car; half day; dogs generally excluded, verify. RESTRICTED FOR JOINT VISIT: dogs refused on both Aiguille du Midi cable-car sections; Brévent alternative separate marker; separate visits only. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1482,7 +1482,7 @@
         "name": "Lac Blanc, Chamonix",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Mont Blanc reflections. Moderate hike/lift; day; reserve dog restrictions. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Mont Blanc reflections. Moderate hike/lift; day; reserve dog restrictions. RESTRICTED FOR JOINT VISIT: Aiguilles Rouges reserve dog ban; access regulation announced June 2027, details pending. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1498,8 +1498,8 @@
         "id": "sc-088",
         "name": "Mer de Glace, Montenvers",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Glacial valley. Train/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Glacial valley. Train/walk; half day. Glacier retreat lowers priority; dog policy on railway verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1516,7 +1516,7 @@
         "name": "Col de l’Iseran",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Vast high Alpine pass. Road; half day; seasonal. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Vast high Alpine pass. Road; half day; seasonal. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1533,7 +1533,7 @@
         "name": "Col du Galibier",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Mountain road and sweeping panorama. Road; half day; seasonal. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Mountain road and sweeping panorama. Road; half day; seasonal. La Meije from La Grave optional views. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1549,8 +1549,8 @@
         "id": "sc-091",
         "name": "Col de la Bonette",
         "kind": "location",
-        "category": "scenic-p1",
-        "description": "Bare high-altitude landscape. Road; half day; seasonal. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p2",
+        "description": "Bare high-altitude landscape. Road; half day; seasonal. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1567,7 +1567,7 @@
         "name": "Gorges de Daluis",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Red rock canyon. Road/short walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Red rock canyon. Road/short walk; half day. Audit suggests northbound to avoid some tunnel lanes; verify direction and clearance. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1584,7 +1584,7 @@
         "name": "Gorges du Cians",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Crimson rock walls. Road; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Crimson rock walls. Road; half day. Tunnel clearance and signed restrictions verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1601,7 +1601,7 @@
         "name": "Verdon Gorge, Route des Crêtes",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Deep turquoise canyon and cliff viewpoints. Road/short walk; day; one-way section/vehicle check. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Deep turquoise canyon and cliff viewpoints. Road/short walk; day; one-way section/vehicle check. Tourism authority: 4.30 m overall, 3.60 m tunnel sides, 12 m length; check actual vehicle height/width and one-way/closure. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1618,7 +1618,7 @@
         "name": "Lac de Sainte-Croix, Verdon",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Turquoise reservoir at canyon mouth. Road/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Turquoise reservoir at canyon mouth. Road/walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1635,7 +1635,7 @@
         "name": "Mercantour, Lac d’Allos",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Large alpine lake. Moderate walk; half/day; core park dog ban. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Large alpine lake. Moderate walk; half/day; core park dog ban. RESTRICTED FOR JOINT VISIT: dogs banned even leashed; reference only. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1652,7 +1652,7 @@
         "name": "Vercors, Combe Laval road",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Cliff-hugging road and limestone walls. Road; half day; height/width check. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Cliff-hugging road and limestone walls. Road; half day; height/width check. Cliff-road clearance/width and restrictions verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1669,7 +1669,7 @@
         "name": "Colorado Provençal, Rustrel",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Ochre badlands. Short walk; 2–3 h; dog rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Ochre badlands. Short walk; 2–3 h; dog rules. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1686,7 +1686,7 @@
         "name": "Calanques, Cassis viewpoints",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "White limestone coastline and blue coves. Walk/boat; day; seasonal fire closures. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "White limestone coastline and blue coves. Walk/boat; day; seasonal fire closures. Fire closure and precise dog-permitted routes verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1703,7 +1703,7 @@
         "name": "Lysefjord, Preikestolen",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Cliff above deep fjord. Moderate hike/boat alternative; day; dog terrain. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Cliff above deep fjord. Moderate hike/boat alternative; day; dog terrain. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1720,7 +1720,7 @@
         "name": "Lysevegen hairpins, Lysebotn",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Steep road overlooking fjord. Road; half day; seasonal. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Steep road overlooking fjord. Road; half day; seasonal. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1736,8 +1736,8 @@
         "id": "sc-102",
         "name": "Vøringsfossen, Hardanger",
         "kind": "location",
-        "category": "scenic-p1",
-        "description": "Waterfall into huge gorge. Short walk; 2–3 h. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p2",
+        "description": "Waterfall into huge gorge. Short walk; 2–3 h. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1753,8 +1753,8 @@
         "id": "sc-103",
         "name": "Låtefossen, Odda",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Twin waterfalls beside road. Road; 1 h. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Twin waterfalls beside road. Road; 1 h. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1771,7 +1771,7 @@
         "name": "Stegastein, Aurlandsfjellet",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Fjord panorama and high snow road. Road; half/day; narrow sections. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Fjord panorama and high snow road. Road; half/day; narrow sections. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1788,7 +1788,7 @@
         "name": "Nærøyfjord, Gudvangen",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Narrow steep-walled fjord. Road/boat; half/day; pet boat rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Narrow steep-walled fjord. Road/boat; half/day; pet boat rules. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1804,8 +1804,8 @@
         "id": "sc-106",
         "name": "Sognefjellet Scenic Route",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Jotunheimen glaciers and high road. Road; day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p1",
+        "description": "Jotunheimen glaciers and high road. Road; day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1822,7 +1822,7 @@
         "name": "Nigardsbreen, Jostedal",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Glacier tongue and glacial lake. Walk; half day; safe viewing only. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Glacier tongue and glacial lake. Walk; half day; safe viewing only. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1839,7 +1839,7 @@
         "name": "Lovatnet and Kjenndalen, Loen",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Turquoise lake under glaciated peaks. Road/walk; half/day; narrow road. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Turquoise lake under glaciated peaks. Road/walk; half/day; narrow road. Audit reports single-track seasonal toll road to Kjenndalen; verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1856,7 +1856,7 @@
         "name": "Gamle Strynefjellsvegen",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Historic gravel mountain road. Road; half day; width and season. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Historic gravel mountain road. Road; half day; width and season. Official scenic-road site flags >8 m length/8 t axle-load limits in part of route; check vehicle dimensions; narrow gravel/season check. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1873,7 +1873,7 @@
         "name": "Geiranger, Flydalsjuvet and Ørnevegen",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Iconic fjord and waterfalls. Road/short walk; day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Iconic fjord and waterfalls. Road/short walk; day. Dalsnibba optional; verify toll/season. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1890,7 +1890,7 @@
         "name": "Trollstigen",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Steep hairpins and waterfall. Road/short walk; half day; confirm road status. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Steep hairpins and waterfall. Road/short walk; half day; confirm road status. Audit reports 12.4 m limit; rockfall closures possible. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1907,7 +1907,7 @@
         "name": "Romsdalen, Trollveggen",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Immense vertical wall. Road/short walk; 2–3 h. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Immense vertical wall. Road/short walk; 2–3 h. Rampestreken steep hike; assess dog. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1923,8 +1923,8 @@
         "id": "sc-113",
         "name": "Atlantic Ocean Road",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Bridges over wild ocean. Road; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Bridges over wild ocean. Road; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1941,7 +1941,7 @@
         "name": "Helgeland coast, Seven Sisters and Torghatten",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Mountain silhouettes, islands, pierced peak. Road/ferries/walk; 1–2 days. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Mountain silhouettes, islands, pierced peak. Road/ferries/walk; 1–2 days. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1957,8 +1957,8 @@
         "id": "sc-115",
         "name": "Saltstraumen",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Powerful tidal maelstrom. Short walk; 2 h; tide timing. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Powerful tidal maelstrom. Short walk; 2 h; tide timing. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1975,7 +1975,7 @@
         "name": "Reine, Hamnøy and Sakrisøy",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Granite peaks above fishing villages. Road/short walks; day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Granite peaks above fishing villages. Road/short walks; day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -1992,7 +1992,7 @@
         "name": "Utakleiv and Haukland beaches",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Arctic beaches framed by mountains. Short walks; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Arctic beaches framed by mountains. Short walks; half day. Kvalvika/Ryten separate optional hike; not same beach access. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2008,8 +2008,8 @@
         "id": "sc-118",
         "name": "Unstad, Lofoten",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Surf coast and steep peaks. Road/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Surf coast and steep peaks. Road/walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2026,7 +2026,7 @@
         "name": "Henningsvær, Lofoten",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Rocky archipelago and mountain backdrop. Road/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Rocky archipelago and mountain backdrop. Road/walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2043,7 +2043,7 @@
         "name": "Senja, Tungeneset and Bergsbotn",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Jagged coastal peaks and fjord overlook. Road/walk; day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Jagged coastal peaks and fjord overlook. Road/walk; day. Segla and Ersfjord optional; steep Segla, dog suitability check. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2059,8 +2059,8 @@
         "id": "sc-121",
         "name": "Andøya Scenic Route, Bleik",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Ocean, peaks and island views. Road/walk; half/day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Ocean, peaks and island views. Road/walk; half/day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2077,7 +2077,7 @@
         "name": "Cirque de Gavarnie, France",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Enormous limestone amphitheatre. Moderate walk; half/day; core park dog restrictions. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Enormous limestone amphitheatre. Moderate walk; half/day; core park dog restrictions. Audit reports limited leashed dog tolerance to Hôtellerie; verify official rules; conditional Pyrenees. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2094,7 +2094,7 @@
         "name": "Pont d’Espagne and Lac de Gaube, France",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Cascades and granite lake. Walk/lift; half/day; dog restrictions. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Cascades and granite lake. Walk/lift; half/day; dog restrictions. Audit reports seasonal dog derogation to Clot and Gaube via lift; verify 2027 exact route; not park-wide permission. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2110,8 +2110,8 @@
         "id": "sc-124",
         "name": "Col du Tourmalet, France",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Classic high Pyrenean road. Road; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Classic high Pyrenean road. Road; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2128,7 +2128,7 @@
         "name": "Calanques de Piana, Corsica",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Red granite towers over sea. Road/short walk; half/day; narrow road. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Red granite towers over sea. Road/short walk; half/day; narrow road. Conditional ferry; dog policy verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2145,7 +2145,7 @@
         "name": "Scandola and Gulf of Porto, Corsica",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Volcanic cliffs and coves. Boat; half day; dog policy. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Volcanic cliffs and coves. Boat; half day; dog policy. Scandola boat dog carriage and ferry policy verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2162,7 +2162,7 @@
         "name": "Col de Bavella, Corsica",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Granite needles and pine forests. Road/short walk; half/day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Granite needles and pine forests. Road/short walk; half/day. Conditional ferry; dog policy verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2179,7 +2179,7 @@
         "name": "Restonica Valley, Corsica",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Granite pools and alpine scenery. Shuttle/walk; day; road damage/access check. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Granite pools and alpine scenery. Shuttle/walk; day; road damage/access check. Restonica vehicle access/dog routes and ferry verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2196,7 +2196,7 @@
         "name": "Bonifacio cliffs, Corsica",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "White limestone above blue sea. Walk/boat; half/day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "White limestone above blue sea. Walk/boat; half/day. Conditional ferry; dog policy verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2213,7 +2213,7 @@
         "name": "Cap Corse, Nonza",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Rugged coast and black beach. Road/walk; half/day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Rugged coast and black beach. Road/walk; half/day. Conditional ferry; dog policy verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2230,7 +2230,7 @@
         "name": "Golfo di Orosei, Cala Gonone, Sardinia",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Limestone sea cliffs and coves. Boat/walk; day; dog rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Limestone sea cliffs and coves. Boat/walk; day; dog rules. Goloritzé/Gorropu separate walks, dog/access verify; SS125 connector optional. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2247,7 +2247,7 @@
         "name": "Capo Caccia, Sardinia",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Sea cliff promontory. Road/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Sea cliff promontory. Road/walk; half day. Capo Caccia distinct from Capo Testa; separate marker. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2264,7 +2264,7 @@
         "name": "Plitvice Lakes, Croatia",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Terraced turquoise waterfalls. Walk; day; dog leash and ticket rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Terraced turquoise waterfalls. Walk; day; dog leash and ticket rules. Audit reports leashed dogs allowed including boats/trains; verify current rules. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2281,7 +2281,7 @@
         "name": "Paklenica, Croatia",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Limestone gorge beneath Velebit. Walk; half/day; dog rules. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Limestone gorge beneath Velebit. Walk; half/day; dog rules. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2298,7 +2298,7 @@
         "name": "Velebit, Baške Oštarije, Croatia",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Mountain ridge and Adriatic views. Road/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Mountain ridge and Adriatic views. Road/walk; half day. Mountain road distinct from D8 and Pag; separate markers. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2314,8 +2314,8 @@
         "id": "sc-147",
         "name": "Zrmanja Canyon viewpoint, Croatia",
         "kind": "location",
-        "category": "scenic-p3",
-        "description": "River in arid limestone canyon. Short walk; 1–2 h. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p2",
+        "description": "River in arid limestone canyon. Short walk; 1–2 h. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2332,7 +2332,7 @@
         "name": "Štrbački Buk, Una, Bosnia",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Wide waterfalls and emerald river. Road/walk; half day; access track. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Wide waterfalls and emerald river. Road/walk; half day; access track. Coordinate suspected wrong; retain approximate anchor pending geocoding, not navigation. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2349,7 +2349,7 @@
         "name": "Blidinje, Bosnia",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Mountain karst and lake. Road/walk; half/day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Mountain karst and lake. Road/walk; half/day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2366,7 +2366,7 @@
         "name": "Durmitor Ring, Sedlo Pass, Montenegro",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Sculptural karst peaks and winding road. Road; day; narrow sections. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Sculptural karst peaks and winding road. Road; day; narrow sections. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2383,7 +2383,7 @@
         "name": "Black Lake, Žabljak, Montenegro",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Glacial lake and mountain forest. Short walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Glacial lake and mountain forest. Short walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2400,7 +2400,7 @@
         "name": "Tara Canyon, Đurđevića bridge, Montenegro",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Deep river gorge. Road/short walk; 1–2 h. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Deep river gorge. Road/short walk; 1–2 h. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2417,7 +2417,7 @@
         "name": "Piva Canyon and lake, Montenegro",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Turquoise reservoir and cliff road. Road; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Turquoise reservoir and cliff road. Road; half day. Unlit tunnels; exact clearance verify before routing. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2433,8 +2433,8 @@
         "id": "sc-154",
         "name": "Kotor Bay, Lovćen road, Montenegro",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Mountain-framed bay. Road/viewpoint; half day; tight turns. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p1",
+        "description": "Mountain-framed bay. Road/viewpoint; half day; tight turns. Promoted for mountains and sea; serpentine narrow/congested. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2451,7 +2451,7 @@
         "name": "Theth and Tërthore Pass, Albania",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Accursed Mountains valley. Road or local transport; day; verify camper access. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Accursed Mountains valley. Road or local transport; day; verify camper access. Recent travel reports describe paved SH21 approach since 2021; narrow sections and seasonal snow check. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2468,7 +2468,7 @@
         "name": "Valbona Valley, Albania",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Towering limestone mountain walls. Road/walk; day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Towering limestone mountain walls. Road/walk; day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2484,8 +2484,8 @@
         "id": "sc-157",
         "name": "Komani Lake, Albania",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Fjord-like reservoir. Boat; half/day; rough approach, vehicle ferry dimensions. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p1",
+        "description": "Fjord-like reservoir. Boat; half/day; rough approach, vehicle ferry dimensions. Vehicle ferry; confirm dimensions, weight, dog carriage, approach and timetable. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2502,7 +2502,7 @@
         "name": "Llogara Pass, Albania",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Mountains falling into Ionian Sea. Road; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Mountains falling into Ionian Sea. Road; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2518,8 +2518,8 @@
         "id": "sc-159",
         "name": "Osum Canyon, Albania",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Deep sculpted gorge. Road/short walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Deep sculpted gorge. Road/short walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2535,8 +2535,8 @@
         "id": "sc-160",
         "name": "Blue Eye, Syri i Kaltër, Albania",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Intensely blue karst spring. Walk; 2–3 h; access and dogs. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Intensely blue karst spring. Walk; 2–3 h; access and dogs. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2553,7 +2553,7 @@
         "name": "Vikos Gorge, Oxya viewpoint, Greece",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Huge Pindus limestone canyon. Short walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Huge Pindus limestone canyon. Short walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2570,7 +2570,7 @@
         "name": "Papigo and Voidomatis River, Greece",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "Towering cliffs and turquoise pools. Road/walk; day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Towering cliffs and turquoise pools. Road/walk; day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2587,7 +2587,7 @@
         "name": "Meteora, Greece",
         "kind": "location",
         "category": "scenic-p1",
-        "description": "Exceptional sandstone pillars. Road/walk; day; monasteries optional. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Exceptional sandstone pillars. Road/walk; day; monasteries optional. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2603,8 +2603,8 @@
         "id": "sc-164",
         "name": "Mount Olympus, Prionia, Greece",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Gorges and high peaks. Road/walk; half/day; trail access. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Gorges and high peaks. Road/walk; half/day; trail access. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2620,8 +2620,8 @@
         "id": "sc-165",
         "name": "Pelion, Mylopotamos, Greece",
         "kind": "location",
-        "category": "scenic-p2",
-        "description": "Forest-covered mountains and sea cliffs. Road/walk; half day. Approximate regional anchor; not a verified access point. Optional candidate."
+        "category": "scenic-p3",
+        "description": "Forest-covered mountains and sea cliffs. Road/walk; half day. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2638,7 +2638,7 @@
         "name": "Matka Canyon, North Macedonia",
         "kind": "location",
         "category": "scenic-p3",
-        "description": "Limestone canyon and lake. Walk/boat; half day; optional border. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "Limestone canyon and lake. Walk/boat; half day; optional border. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
@@ -2655,13 +2655,659 @@
         "name": "Galičica pass, North Macedonia",
         "kind": "location",
         "category": "scenic-p2",
-        "description": "High ridge between Ohrid and Prespa. Road/walk; half day; seasonal. Approximate regional anchor; not a verified access point. Optional candidate."
+        "description": "High ridge between Ohrid and Prespa. Road/walk; half day; seasonal. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
           20.82,
           40.96
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-206",
+        "name": "Zagari Pass, Ushguli–Lentekhi, GE",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Scenic Svaneti loop; half/day summer; paved sections, landslide/gravel and seasonal closure risk. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.06,
+          42.86
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-204",
+        "name": "Ölüdeniz and Babadağ, TR",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Lagoon and mountain/sea panorama; day spring/autumn; lift dog policy verify; heat. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.18,
+          36.53
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-205",
+        "name": "Kaş–Kalkan D400 and Kaputaş, TR",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Cliff road and turquoise coves; day spring/autumn; stairs, heat and parking check. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.45,
+          36.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-207",
+        "name": "Karanlık Kanyon, Kemaliye, TR",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Euphrates gorge; day Apr–Oct; no camper on narrow Taş Yol; local transport/dog verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.49,
+          39.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-230",
+        "name": "Aladağlar, Demirkazık, TR",
+        "kind": "location",
+        "category": "scenic-p3",
+        "description": "Taurus limestone; day Jun–Sep; hiking-heavy, side-road/dog check. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.16,
+          37.83
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-232",
+        "name": "Mount Ararat, Doğubayazıt, TR",
+        "kind": "location",
+        "category": "scenic-p3",
+        "description": "Isolated volcano; half/day spring/autumn; eastern route only, border/access check. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.13,
+          39.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-233",
+        "name": "Nemrut caldera, Tatvan, TR",
+        "kind": "location",
+        "category": "scenic-p3",
+        "description": "Crater lakes; day Jun–Oct; steep access/dog check; eastern route only. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.23,
+          38.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-213",
+        "name": "Verzasca, Lavertezzo, CH",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Granite pools and emerald river; half/day May–Oct; narrow parking/dog verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.84,
+          46.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-214",
+        "name": "Maggia valley, Foroglio, CH",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Waterfall and stone villages; half/day May–Oct; local access verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55,
+          46.37
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-226",
+        "name": "Mosel loop, Calmont/Bremm, DE",
+        "kind": "location",
+        "category": "scenic-p3",
+        "description": "Vineyard river bend near Cologne; half/day spring/autumn; dog/access check. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.12,
+          50.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-238",
+        "name": "Tomášovský výhľad, Slovak Paradise, SK",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Cliff panorama; half/day May–Oct; alternative to ladders; exact dog route verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4,
+          48.95
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-239",
+        "name": "Eibsee, Zugspitze, DE",
+        "kind": "location",
+        "category": "scenic-p3",
+        "description": "Lake below mountain; half/day May–Oct; separate from Partnachklamm; dog/access verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.98,
+          47.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-243",
+        "name": "Pravčická brána, Bohemian Switzerland, CZ",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Sandstone arch; half/day spring/autumn; fire-affected trails/dog access verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.28,
+          50.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-203",
+        "name": "Étretat, Côte d’Albâtre, FR",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Chalk arches and sea stacks; day Apr–Oct; cliff paths, dog and parking verify; western detour. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.19,
+          49.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-215",
+        "name": "Estérel, Corniche d’Or, FR",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Red cliffs and Mediterranean sea near Nice; day spring/autumn; fire closures. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.92,
+          43.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-216",
+        "name": "Ardèche Gorge, Pont d’Arc, FR",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Natural arch/canyon road; day spring/autumn; road/dog verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.42,
+          44.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-217",
+        "name": "Crozon peninsula, FR",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Atlantic cliffs; day Apr–Oct; conditional west detour; dog/access verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.62,
+          48.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-218",
+        "name": "Pointe du Raz, FR",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Atlantic headland; half/day; conditional west detour; path/parking verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.74,
+          48.04
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-236",
+        "name": "Opal Coast, Cap Blanc-Nez, FR",
+        "kind": "location",
+        "category": "scenic-p3",
+        "description": "Chalk headland; half/day; conditional Calais route, dog/parking verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.71,
+          50.92
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-237",
+        "name": "Brévent, Chamonix, FR",
+        "kind": "location",
+        "category": "scenic-p1",
+        "description": "Mont Blanc panorama; half/day Jun–Sep; lift dog policy verify; alternative to Aiguille du Midi. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.84,
+          45.93
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-223",
+        "name": "Etna, Rifugio Sapienza, IT",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Active volcano/lava fields; day spring/autumn; southern detour plus Sicily ferry; eruption/dog rules verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15,
+          37.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-227",
+        "name": "Northern Lake Garda, Riva–Limone–Tremosine, IT",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Mountains/lake; day; normal main roads; Forra reported 3 m clearance/one-way, verify; not required. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.76,
+          45.77
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-240",
+        "name": "Capo Testa, Sardinia, IT",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Granite coast; half/day spring/autumn; conditional island; dog/access verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14,
+          41.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-219",
+        "name": "Hjørundfjord, Sunnmøre Alps, NO",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Alpine peaks rising from fjord; 1–2 days Jun–Sep; ferries/narrow roads verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.66,
+          62.19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-220",
+        "name": "Lyngen Alps, NO",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Glaciated peaks/fjord; 2–3 days Jun–Sep; extension beyond Senja; ferry/dog verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.22,
+          69.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-221",
+        "name": "Kvaløya, Ersfjordbotn, NO",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Arctic fjords by bridge; half/day Jun–Sep; extension beyond Senja. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.63,
+          69.69
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-222",
+        "name": "Sommarøy, NO",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "White beaches and island seascapes; half/day Jun–Sep; conditional Arctic extension. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.01,
+          69.64
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-234",
+        "name": "Abisko and Lapporten, SE",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Arctic valley/light; half/day on E10 return; park dog rules verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.83,
+          68.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-208",
+        "name": "Uvac meanders, Molitva, RS",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "River loops and vultures; half/day May–Oct; recent paved access report; anchor uncertain, verify road/dog. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.94,
+          43.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-209",
+        "name": "Iron Gates, Danube gorge, RS/RO",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Large river and cliffs; day; both banks possible separately; no implied border crossing. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3,
+          44.64
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-210",
+        "name": "Biokovo Skywalk and Sveti Jure, HR",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "High karst to sea; half/day Apr–Oct; timed narrow road; camper/dog acceptance verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.07,
+          43.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-211",
+        "name": "Sutjeska, Tjentište and Perućica, BA",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Forest/karst peaks; 1–2 days Jun–Oct; marked trails only due to mines; dog/access verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.69,
+          43.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-212",
+        "name": "Prokletije, Grbaja valley, ME",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Limestone cirque; day Jun–Oct; complementary to Theth; road/dog verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.79,
+          42.53
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-228",
+        "name": "Lefkada west coast, Porto Katsiki, GR",
+        "kind": "location",
+        "category": "scenic-p3",
+        "description": "White cliffs and sea; day spring/autumn; causeway; narrow roads/stairs/dog verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.55,
+          38.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-229",
+        "name": "Vjosa, Përmet and Lëngarica, AL",
+        "kind": "location",
+        "category": "scenic-p3",
+        "description": "Wild river/canyon; half/day May–Oct; water/dog access verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.43,
+          40.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-231",
+        "name": "Lake Skadar, Pavlova Strana, ME",
+        "kind": "location",
+        "category": "scenic-p3",
+        "description": "River horseshoe; half/day spring/autumn; narrow approach verify. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.05,
+          42.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-241",
+        "name": "D8, Velebit Channel coast, HR",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "White karst above sea; half/day spring/autumn; bora wind/road check. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.92,
+          44.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sc-242",
+        "name": "Pag island moonscape, HR",
+        "kind": "location",
+        "category": "scenic-p2",
+        "description": "Barren limestone island; half/day spring/autumn; bridge, dog/parking check. Approximate scenic anchor; not a navigation waypoint. Optional candidate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.02,
+          44.44
         ]
       }
     },
