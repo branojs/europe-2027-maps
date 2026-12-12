@@ -275,18 +275,36 @@
       "name": "Detailed complete exploration loop",
       "status": "candidate",
       "geojson": "routes/continental-detailed-exploration.geojson",
-      "revision": 1,
+      "revision": 2,
       "updatedAt": "2026-12-12",
       "calculatedAt": "2026-12-12",
       "color": "#247a7f",
-      "description": "Hypothetical detailed scenic loop covering principal regions and all five mandatory cities; independent optional branches excluded.",
+      "description": "Detailed scenic candidate with all five mandatory cities and conditional return via Kipi / İpsala. Compare the Kapıkule fallback if conditions or documents require it.",
       "statistics": {
-        "distanceKm": 33926.4986,
-        "drivingHours": 508.82955555555554,
-        "drivingDays": 84.80492592592593,
-        "durationDays": 305
+        "distanceKm": 33644.770200000006,
+        "drivingHours": 504.25505555555554,
+        "drivingDays": 84.04250925925926,
+        "durationDays": 273
       },
-      "notes": "OSRM car-model totals include embedded local ferry steps, exclude explicit schematic sea links. Display geometry simplified nominal 50 m; not navigation. Conditional seasonal roads/ferries, vehicle dimensions/access, border and dog documents, insurance and working sites not certified. Duration is a comparative model: 130 days outside Europe plus European circuit at four workdays/week, 190 h discretionary benchmark, 20% driving uplift and 32 h ferry allowance; not a forecast or approved itinerary. Further local exploration and independent extensions not all routed."
+      "notes": "Comparable duration uses 100 days for Eurasian transit, four workdays per week, a 190 h discretionary benchmark, 20% European driving uplift and 32 h explicit ferry allowance. The 110-day transit stress case adds ten calendar days. OSRM totals include embedded local ferries and exclude explicit schematic sea crossings. Display geometry uses nominal 50 m simplification. Seasonal and vehicle access, crossing eligibility, border queues and local detours are outside the routing model."
+    },
+    {
+      "id": "continental-detailed-kapikule",
+      "name": "Detailed exploration loop — Kapıkule fallback",
+      "status": "candidate",
+      "geojson": "routes/continental-detailed-kapikule.geojson",
+      "revision": 1,
+      "updatedAt": "2026-12-12",
+      "calculatedAt": "2026-12-12",
+      "color": "#927144",
+      "description": "The same detailed scenic loop with return via Ormenio and Kapıkule, then the Black Sea corridor to Georgia.",
+      "statistics": {
+        "distanceKm": 33790.4947,
+        "drivingHours": 505.71158333333335,
+        "drivingDays": 84.28526388888889,
+        "durationDays": 274
+      },
+      "notes": "Comparable duration uses 100 days for Eurasian transit, four workdays per week, a 190 h discretionary benchmark, 20% European driving uplift and 32 h explicit ferry allowance. The 110-day transit stress case adds ten calendar days. OSRM totals include embedded local ferries and exclude explicit schematic sea crossings. Display geometry uses nominal 50 m simplification. Seasonal and vehicle access, crossing eligibility, border queues and local detours are outside the routing model."
     }
   ]
 }
