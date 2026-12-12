@@ -269,6 +269,24 @@
         "durationDays": null
       },
       "notes": "Reconciled catalogue v4. Approximate scenic anchors, not navigation waypoints. All visits conditional; no route selection. P1/P2/P3 are proposed destination priorities."
+    },
+    {
+      "id": "continental-detailed-exploration",
+      "name": "Detailed complete exploration loop",
+      "status": "candidate",
+      "geojson": "routes/continental-detailed-exploration.geojson",
+      "revision": 1,
+      "updatedAt": "2026-12-12",
+      "calculatedAt": "2026-12-12",
+      "color": "#247a7f",
+      "description": "Hypothetical detailed scenic loop covering principal regions and all five mandatory cities; independent optional branches excluded.",
+      "statistics": {
+        "distanceKm": 33926.4986,
+        "drivingHours": 508.82955555555554,
+        "drivingDays": 84.80492592592593,
+        "durationDays": 305
+      },
+      "notes": "OSRM car-model totals include embedded local ferry steps, exclude explicit schematic sea links. Display geometry simplified nominal 50 m; not navigation. Conditional seasonal roads/ferries, vehicle dimensions/access, border and dog documents, insurance and working sites not certified. Duration is a comparative model: 130 days outside Europe plus European circuit at four workdays/week, 190 h discretionary benchmark, 20% driving uplift and 32 h ferry allowance; not a forecast or approved itinerary. Further local exploration and independent extensions not all routed."
     }
   ]
 }
