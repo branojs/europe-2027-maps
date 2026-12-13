@@ -1,0 +1,1226 @@
+{
+  "type": "FeatureCollection",
+  "positionData": {
+    "attribution": "Workshop locations © OpenStreetMap contributors where an OpenStreetMap positionSource is given.",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "osmCopyright": "https://www.openstreetmap.org/copyright",
+    "notes": "A premises pin indicates a matched address or business premise. Approximate pins indicate a street or area and use business-name and address searches for onward navigation."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.613904,
+          43.824407
+        ]
+      },
+      "properties": {
+        "id": "urumqi-isuzu",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Xinjiang Lingrui Zhongyue",
+        "area": "Ürümqi, China",
+        "address": "新疆铃锐众悦",
+        "description": "Jiangxi Isuzu 4S fallback if passing through Ürümqi.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/relation/2752472",
+        "website": "https://dealer.autohome.com.cn/2105065/info.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.921359,
+          43.287105
+        ]
+      },
+      "properties": {
+        "id": "cbc-almaty",
+        "kind": "location",
+        "category": "truck",
+        "name": "CBC Isuzu Almaty",
+        "area": "Almaty, Kazakhstan",
+        "address": "Ryskulova 57V/1",
+        "description": "Official truck service network. Ask about pickup service or a referral.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/way/249676655",
+        "phone": "+7 707 707 7210",
+        "website": "https://isuzu.kz/service",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.985854,
+          47.156922
+        ]
+      },
+      "properties": {
+        "id": "cbc-atyrau",
+        "kind": "location",
+        "category": "truck",
+        "name": "CBC Isuzu Atyrau",
+        "area": "Atyrau, Kazakhstan",
+        "address": "Atyrau–Dossor highway 101, Zhuldyz",
+        "description": "Truck service lead before and after Russian transit. Confirm pickup support.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/639882000",
+        "phone": "+7 707 707 7210",
+        "website": "https://isuzu.kz/service",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.274987,
+          50.215757
+        ]
+      },
+      "properties": {
+        "id": "cbc-aktobe",
+        "kind": "location",
+        "category": "truck",
+        "name": "CBC Isuzu Aktobe",
+        "area": "Aktobe, Kazakhstan",
+        "address": "Kursantskoye Shosse 842",
+        "description": "Official truck network. Pickup acceptance is unconfirmed.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/27741648",
+        "phone": "+7 707 707 7210",
+        "website": "https://isuzu.kz/service",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.71667,
+          42.36667
+        ]
+      },
+      "properties": {
+        "id": "cbc-shymkent",
+        "kind": "location",
+        "category": "truck",
+        "name": "CBC Isuzu Shymkent",
+        "area": "Shymkent, Kazakhstan",
+        "address": "Tasay 19/1",
+        "description": "Official truck network. Pickup acceptance is unconfirmed.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://mapcarta.com/15382544",
+        "phone": "+7 707 707 7210",
+        "website": "https://isuzu.kz/service",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.906286,
+          43.350025
+        ]
+      },
+      "properties": {
+        "id": "bosch-almaty",
+        "kind": "location",
+        "category": "independent",
+        "name": "Bosch Diesel Service",
+        "area": "Almaty, Kazakhstan",
+        "address": "Burundayskaya 47, Karasu",
+        "description": "Fuel-system lead. Confirm whole-vehicle intake.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/way/948644637",
+        "phone": "+7 727 312 2122",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.518245,
+          44.834571
+        ]
+      },
+      "properties": {
+        "id": "bekauto",
+        "kind": "location",
+        "category": "independent",
+        "name": "Bekauto",
+        "area": "Kyzylorda, Kazakhstan",
+        "address": "Altynsarin 75",
+        "description": "General roadside repair lead. D-Max capability is unconfirmed.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/way/454225392",
+        "phone": "+7 705 843 8175",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.09545,
+          46.357825
+        ]
+      },
+      "properties": {
+        "id": "avto-region",
+        "kind": "location",
+        "category": "independent",
+        "name": "Avto Region",
+        "area": "Astrakhan, Russia",
+        "address": "Slavyanskaya 1D/2",
+        "description": "General diagnostics, fuel system and running gear. Emergency lead.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/way/145406581",
+        "website": "https://yandex.com/maps/org/avto_region/1703915958/",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.966625,
+          46.443895
+        ]
+      },
+      "properties": {
+        "id": "diesel-astrakhan",
+        "kind": "location",
+        "category": "independent",
+        "name": "Diesel Service",
+        "area": "Astrakhan, Russia",
+        "address": "Burdenko 55",
+        "description": "Maps-listed diesel workshop. Emergency lead.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/405487606",
+        "phone": "+7 905 364 44 04",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.26426,
+          46.299539
+        ]
+      },
+      "properties": {
+        "id": "avtoremont-elista",
+        "kind": "location",
+        "category": "independent",
+        "name": "Avtoremont",
+        "area": "Elista, Russia",
+        "address": "Kirova 117",
+        "description": "General local repair lead. D-Max capability is unconfirmed.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/46788559",
+        "phone": "+7 906 176 99 09",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.635741,
+          43.049768
+        ]
+      },
+      "properties": {
+        "id": "solo-car",
+        "kind": "location",
+        "category": "independent",
+        "name": "SOLO-CAR Diagnostics",
+        "area": "Vladikavkaz, Russia",
+        "address": "Astana Kesayeva 66",
+        "description": "Maps-listed diagnostics. Emergency lead.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/239962139",
+        "phone": "+7 918 821 53 32",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.783459,
+          41.815418
+        ]
+      },
+      "properties": {
+        "id": "diesel-master",
+        "kind": "location",
+        "category": "independent",
+        "name": "Diesel Master",
+        "area": "Tbilisi, Georgia",
+        "address": "M. Mrevlishvili Street, Avchala",
+        "description": "First oil-service and diesel diagnostics lead in Tbilisi.",
+        "locationPrecision": "premises",
+        "positionSource": "https://en.diesel-master-tbilisi.com/",
+        "phone": "+995 574 16 47 13",
+        "website": "https://en.diesel-master-tbilisi.com/",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.7708,
+          41.790078
+        ]
+      },
+      "properties": {
+        "id": "tegeta-central",
+        "kind": "location",
+        "category": "independent",
+        "name": "Tegeta Motors Central",
+        "area": "Tbilisi, Georgia",
+        "address": "129 D. Aghmashenebeli Alley",
+        "description": "General service backup. Confirm pickup intake and equipment.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/12131339442",
+        "phone": "+995 32 226 44 44",
+        "website": "https://tegeta.ge/en/branches",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.691261,
+          42.232366
+        ]
+      },
+      "properties": {
+        "id": "tegeta-kutaisi",
+        "kind": "location",
+        "category": "independent",
+        "name": "Tegeta Motors Kutaisi #2",
+        "area": "Kutaisi, Georgia",
+        "address": "Nikea Street, 9th lane 2A",
+        "description": "Oil-service fallback on the westbound route.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/1443683491",
+        "phone": "+995 32 226 44 44",
+        "website": "https://tegetamotors.ge/en/branches/qutaisis-filiali--2",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.626513,
+          41.620678
+        ]
+      },
+      "properties": {
+        "id": "tegeta-batumi",
+        "kind": "location",
+        "category": "independent",
+        "name": "Tegeta Motors Batumi",
+        "area": "Batumi, Georgia",
+        "address": "1 Yuri Gagarin Street",
+        "description": "Later Georgian oil-service fallback before the Turkish border.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/node/7003841691",
+        "phone": "+995 32 226 44 44",
+        "website": "https://tegetamotors.ge/en/branches/batumis-filiali-",
+        "yandex": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.5617,
+          41.02884
+        ]
+      },
+      "properties": {
+        "id": "yilkoy",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Yılköy Isuzu",
+        "area": "Akçaabat / Trabzon, Türkiye",
+        "address": "Adnan Menderes Cd. No. 239/A, Yeni Mah.",
+        "description": "First strong D-Max lead. Confirm where the service bay is. The operator publishes a different address from some map listings.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/node/9499259484",
+        "phone": "+90 462 260 07 77",
+        "website": "https://www.yilkoy.com.tr/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.407876,
+          41.242118
+        ]
+      },
+      "properties": {
+        "id": "oto-fenler",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Oto Fenler",
+        "area": "Tekkeköy / Samsun, Türkiye",
+        "address": "Bayraktar Cd. No. 3, Örnek Sanayi Sitesi",
+        "description": "Separate D-Max workshop fallback after Trabzon.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/425706181",
+        "phone": "+90 362 266 78 41",
+        "website": "https://www.isuzu.com.tr/satis/satis-noktalarimiz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.950324,
+          41.084088
+        ]
+      },
+      "properties": {
+        "id": "uluman",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Uluman Isuzu",
+        "area": "Istanbul, Türkiye",
+        "address": "Mareşal Fevzi Çakmak Cd. No. 9G, Eyüpsultan",
+        "description": "D-Max directory lists service and parts.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/1262828819",
+        "phone": "444 7 858",
+        "website": "https://d-max.com.tr/bayi-ve-servisler"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8041,
+          41.1591
+        ]
+      },
+      "properties": {
+        "id": "aksu-oto",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Aksu Oto",
+        "area": "Çorlu, Türkiye",
+        "address": "Midilli 3. Sokak 2/A, Zafer Mah.",
+        "description": "D-Max service and parts on the western Türkiye corridor.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/node/26505113",
+        "phone": "+90 282 673 28 08",
+        "website": "https://d-max.com.tr/bayi-ve-servisler"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.737531,
+          42.183729
+        ]
+      },
+      "properties": {
+        "id": "sfa-plovdiv",
+        "kind": "location",
+        "category": "dmax",
+        "name": "SFA Retail Plovdiv",
+        "area": "Plovdiv, Bulgaria",
+        "address": "Vasil Levski 143",
+        "description": "Authorized Isuzu service and parts.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/node/9073486920",
+        "phone": "+359 32 908 013",
+        "website": "https://sfa-retail.bg/centrove/plovdiv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.460117,
+          42.530108
+        ]
+      },
+      "properties": {
+        "id": "sfa-burgas",
+        "kind": "location",
+        "category": "dmax",
+        "name": "SFA Retail Burgas",
+        "area": "Burgas, Bulgaria",
+        "address": "Transportna 3",
+        "description": "Authorized Isuzu service on the coastal option.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/1066018350",
+        "phone": "+359 56 860 111",
+        "website": "https://sfa-retail.bg/centrove/burgas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.886101,
+          44.312565
+        ]
+      },
+      "properties": {
+        "id": "simode",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Simode Impex",
+        "area": "Craiova, Romania",
+        "address": "Calea București 138/2",
+        "description": "Romanian Isuzu service network.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/677725005",
+        "phone": "+40 251 406 851",
+        "website": "https://isuzu-romania.ro/service/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.169116,
+          45.780066
+        ]
+      },
+      "properties": {
+        "id": "autokino",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Autokino",
+        "area": "Șelimbăr / Sibiu, Romania",
+        "address": "Șoseaua Sibiului 60",
+        "description": "Romanian Isuzu service network.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/866673018",
+        "phone": "+40 747 282 583",
+        "website": "https://isuzu-romania.ro/service/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.974604,
+          47.041804
+        ]
+      },
+      "properties": {
+        "id": "anvelo",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Anvelo Center",
+        "area": "Oradea, Romania",
+        "address": "Calea Clujului 300",
+        "description": "Authorized D-Max network branch, useful on either transit.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/1082283125",
+        "phone": "+40 359 420 420",
+        "website": "https://isuzu-romania.ro/service/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.587743,
+          47.503551
+        ]
+      },
+      "properties": {
+        "id": "tipp-auto",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Tipp Autó",
+        "area": "Debrecen, Hungary",
+        "address": "Szikgáti út 11",
+        "description": "Authorized D-Max workshop near Oradea.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/289040234",
+        "website": "https://www.isuzu.hu/szerviz/markaszervizek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.265294,
+          48.991833
+        ]
+      },
+      "properties": {
+        "id": "stilcar-presov",
+        "kind": "location",
+        "category": "dmax",
+        "name": "STILCAR Prešov",
+        "area": "Prešov, Slovakia",
+        "address": "Pod Táborom 47",
+        "description": "D-Max maintenance, diagnostics and parts.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/14139561589",
+        "phone": "+421 915 429 237",
+        "website": "https://imanauto.sk/isuzu/servis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.26642,
+          48.685305
+        ]
+      },
+      "properties": {
+        "id": "stilcar-kosice",
+        "kind": "location",
+        "category": "dmax",
+        "name": "STILCAR Košice",
+        "area": "Košice, Slovakia",
+        "address": "Hraničná 1",
+        "description": "Sister branch to Prešov. Advertises Isuzu servicing.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/9015283947",
+        "website": "https://imanauto.sk/isuzu/kontakty"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.168286,
+          48.184554
+        ]
+      },
+      "properties": {
+        "id": "tsm-bratislava",
+        "kind": "location",
+        "category": "dmax",
+        "name": "TSM-AX Bratislava",
+        "area": "Bratislava, Slovakia",
+        "address": "Vajnorská 127/C",
+        "description": "Listed D-Max dealer. Confirm the pickup workshop scope and location.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/253677558",
+        "website": "https://www.tsm.sk/kontakt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.674276,
+          50.99039
+        ]
+      },
+      "properties": {
+        "id": "hambloch",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Hambloch Nutzfahrzeuge",
+        "area": "Bergheim / Cologne, Germany",
+        "address": "Industriestraße 13–15",
+        "description": "Authorized D-Max 4×4 maintenance and repair.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/way/399281713",
+        "phone": "+49 2271 51011",
+        "website": "https://www.hambloch-nfz.de/leistungen/gelaendewagen-wartung-instandsetzung/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.295861,
+          50.941881
+        ]
+      },
+      "properties": {
+        "id": "wilke",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Autohaus Wilke",
+        "area": "Overath / Cologne, Germany",
+        "address": "Am Weidenbach 12A",
+        "description": "Authorized D-Max dealer east of Cologne. Confirm workshop scope.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/26994673",
+        "phone": "+49 2206 8544880",
+        "website": "https://haendler.isuzu-sales.de/nordrhein-westfalen/overath/autohaus-wilke/de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.585971,
+          46.755553
+        ]
+      },
+      "properties": {
+        "id": "pieren",
+        "kind": "location",
+        "category": "truck",
+        "name": "Garage Pieren",
+        "area": "Thierachern / Bern, Switzerland",
+        "address": "Thunstrasse 32",
+        "description": "Isuzu commercial-vehicle service. Confirm D-Max 1.9 acceptance.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/1654906793",
+        "phone": "+41 33 346 60 00",
+        "website": "https://www.pieren-ag.ch/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.33357,
+          43.78404
+        ]
+      },
+      "properties": {
+        "id": "canovas",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Canovas Group",
+        "area": "Contes / Nice, France",
+        "address": "ZI La Roseyre, Contes",
+        "description": "D-Max and aftersales group. Confirm which branch handles the pickup.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/663834036",
+        "phone": "+33 4 93 41 06 30",
+        "website": "https://www.canovasgroup.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.200263,
+          43.764818
+        ]
+      },
+      "properties": {
+        "id": "nice-trucks",
+        "kind": "location",
+        "category": "truck",
+        "name": "Nice Trucks Services",
+        "area": "Gattières / Nice, France",
+        "address": "221 avenue de la Tourre",
+        "description": "Isuzu truck repair. Ask if it can accept this pickup-based camper.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/944796291",
+        "phone": "+33 4 83 66 23 34",
+        "website": "https://www.groupe-trucks-services.fr/annuaire_organisation/nice-trucks-services/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.367349,
+          49.226694
+        ]
+      },
+      "properties": {
+        "id": "mary-caen",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Mary Automobiles Isuzu",
+        "area": "Biéville-Beuville / Caen, France",
+        "address": "Boulevard du Suffolk",
+        "description": "Isuzu workshop on the onward drive from Cherbourg.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/673397994",
+        "phone": "+33 2 31 35 76 00",
+        "website": "https://www.maryautomobiles.fr/apres-vente/isuzu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.928033,
+          57.042207
+        ]
+      },
+      "properties": {
+        "id": "pedersen-aalborg",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Pedersen & Nielsen",
+        "area": "Aalborg, Denmark",
+        "address": "Jyllandsgade 28",
+        "description": "Authorized Isuzu workshop before the Hirtshals ferry.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/343021520",
+        "website": "https://www.autohus.dk/autoriserede-vaerksteder/isuzu-vaerksted/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.372018,
+          63.36113
+        ]
+      },
+      "properties": {
+        "id": "rsa-trondheim",
+        "kind": "location",
+        "category": "dmax",
+        "name": "RSA BIL Trondheim",
+        "area": "Heimdal / Trondheim, Norway",
+        "address": "Vestre Rosten 71",
+        "description": "Isuzu dealer and workshop before Helgeland.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/2958723643",
+        "phone": "+47 72 88 20 00",
+        "website": "https://www.meca.no/bilverksted/heimdal/rsa-bil-trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.418672,
+          67.279206
+        ]
+      },
+      "properties": {
+        "id": "nordvik-bodo",
+        "kind": "location",
+        "category": "independent",
+        "name": "Nordvik CAR Bodø",
+        "area": "Bodø, Norway",
+        "address": "Verkstedveien 9A",
+        "description": "General repair before Lofoten. Confirm current workshop location and intake.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/3123915794",
+        "phone": "+47 75 51 40 50",
+        "website": "https://www.nordvik.no/2023/10/nordvik-car-har-apnet-nytt-bilverksted/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.42204,
+          67.261512
+        ]
+      },
+      "properties": {
+        "id": "nordvik-fauske",
+        "kind": "location",
+        "category": "independent",
+        "name": "Nordvik Fauske",
+        "area": "Fauske, Norway",
+        "address": "Vikaveien 50",
+        "description": "All-makes mechanical fallback before Lofoten.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/3120023963",
+        "phone": "+47 75 60 19 90",
+        "website": "https://www.nordvik.no/forhandlere/?tjeneste=service"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.388664,
+          68.41916
+        ]
+      },
+      "properties": {
+        "id": "fagerthun",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Fagerthun Bil",
+        "area": "Ankenes / Narvik, Norway",
+        "address": "Ankenesveien 7",
+        "description": "D-Max dealer and Isuzu workshop on the route to Sweden.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/735288787",
+        "phone": "+47 76 96 50 00",
+        "website": "https://www.fagerthun-bil.no/verksted/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.27223,
+          67.845488
+        ]
+      },
+      "properties": {
+        "id": "nord-service",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Nord Service",
+        "area": "Kiruna, Sweden",
+        "address": "Lastvägen 50A",
+        "description": "Authorized Isuzu workshop on the inland transfer.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/30798904",
+        "website": "https://www.isuzusverige.se/aterforsaljare/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.145954,
+          65.583119
+        ]
+      },
+      "properties": {
+        "id": "bosses-bil",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Bosses Bil & Motor",
+        "area": "Luleå, Sweden",
+        "address": "See workshop contact page",
+        "description": "Listed Isuzu branch on the E4 corridor.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/node/27559814",
+        "website": "https://www.bossesbil.se/isuzu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.263074,
+          63.825657
+        ]
+      },
+      "properties": {
+        "id": "umea-van",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Umeå Van Service",
+        "area": "Umeå, Sweden",
+        "address": "See workshop contact page",
+        "description": "Authorized Isuzu workshop on the southbound E4.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/relation/7392435",
+        "website": "https://www.isuzusverige.se/verkstad/umea-van-service/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.209471,
+          57.486621
+        ]
+      },
+      "properties": {
+        "id": "corrie",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Corrie Motors",
+        "area": "Inverness, Scotland",
+        "address": "52 Harbour Road",
+        "description": "D-Max servicing and parts before the Highlands and Skye.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/561073335",
+        "phone": "+44 1463 226000",
+        "website": "https://www.isuzu.co.uk/find-a-dealer/corrie-motors/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.338024,
+          53.519731
+        ]
+      },
+      "properties": {
+        "id": "traynors",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Traynors Garage",
+        "area": "Ballygar, Ireland",
+        "address": "Galway Road, Ballygar",
+        "description": "Approved Isuzu service east of Galway.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/2048328506",
+        "phone": "+353 90 662 4546",
+        "website": "https://www.traynors.ie/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.483875,
+          51.870481
+        ]
+      },
+      "properties": {
+        "id": "dan-seaman",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Dan Seaman Motors",
+        "area": "Cork, Ireland",
+        "address": "Confirm current Isuzu service branch",
+        "description": "Appointed to the Isuzu network. Confirm workshop intake before diverting.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/way/98529748",
+        "website": "https://www.autotrade.ie/index.php/dan-seaman-motors-appointed-official-isuzu-dealer-in-cork/76190"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.979209,
+          45.409548
+        ]
+      },
+      "properties": {
+        "id": "mirandola",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Mirandola Trucks",
+        "area": "Verona, Italy",
+        "address": "Via Garbini 5",
+        "description": "Pickup and commercial Isuzu service before the Dolomites.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/4553676115",
+        "phone": "+39 045 584 977",
+        "website": "https://www.mirandola.it/it/assistenza-e-ricambi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.256556,
+          46.239983
+        ]
+      },
+      "properties": {
+        "id": "fri-mobil",
+        "kind": "location",
+        "category": "dmax",
+        "name": "AC FRI-MOBIL",
+        "area": "Celje, Slovenia",
+        "address": "Dečkova cesta 43",
+        "description": "Authorized Isuzu D-Max workshop.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/7910046997",
+        "phone": "+386 3 425 60 80",
+        "website": "https://isuzu-slovenija.si/kontakt/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.491957,
+          45.351599
+        ]
+      },
+      "properties": {
+        "id": "auto-hr-rijeka",
+        "kind": "location",
+        "category": "truck",
+        "name": "Auto Hrvatska Rijeka",
+        "area": "Čavle / Rijeka, Croatia",
+        "address": "Bujanovo 6",
+        "description": "Isuzu truck workshop. Pickup intake is unconfirmed.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/way/708674577",
+        "website": "https://www.autohrvatska.hr/servis-za-gospodarska-vozila.aspx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.42692,
+          43.547131
+        ]
+      },
+      "properties": {
+        "id": "auto-hr-split",
+        "kind": "location",
+        "category": "truck",
+        "name": "Auto Hrvatska Split",
+        "area": "Kaštel Sućurac / Split, Croatia",
+        "address": "Ulica Ivana Pavla II 1A",
+        "description": "Isuzu truck workshop. Pickup intake is unconfirmed.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/relation/9298004",
+        "website": "https://www.autohrvatska.hr/servis-za-gospodarska-vozila.aspx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.25443,
+          42.421572
+        ]
+      },
+      "properties": {
+        "id": "osmanagic",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Osmanagić Co",
+        "area": "Podgorica, Montenegro",
+        "address": "4. jula bb",
+        "description": "Authorized Isuzu workshop before Albania if the route passes Podgorica.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/2878357622",
+        "phone": "+382 68 818 908",
+        "website": "https://www.osmanagicco.me/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.523237,
+          41.352945
+        ]
+      },
+      "properties": {
+        "id": "mektrin",
+        "kind": "location",
+        "category": "truck",
+        "name": "Mektrin Motors",
+        "area": "Tirana / Durrës corridor, Albania",
+        "address": "Confirm Isuzu service branch",
+        "description": "General workshop with Isuzu truck representation. Pickup support is unverified.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/node/13052535336",
+        "website": "https://mektrin.al/al/servisi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8523,
+          39.664
+        ]
+      },
+      "properties": {
+        "id": "tolis",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Tolis Motors",
+        "area": "Ioannina, Greece",
+        "address": "10th km Ioannina–Athens national road",
+        "description": "Isuzu dealer and service department after Kakavia.",
+        "locationPrecision": "approximate",
+        "positionSource": "https://www.openstreetmap.org/node/139314748",
+        "phone": "+30 26510 93021",
+        "website": "https://www.tolismotorscars.gr/el/etaireia-tolis-motors/diktyo-katastimaton-tolis-motors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.982137,
+          40.574008
+        ]
+      },
+      "properties": {
+        "id": "gianniris",
+        "kind": "location",
+        "category": "dmax",
+        "name": "Gianniris",
+        "area": "Thessaloniki, Greece",
+        "address": "9th km Thessaloniki–Moudania road",
+        "description": "Greek D-Max dealer and aftersales contact.",
+        "locationPrecision": "premises",
+        "positionSource": "https://www.openstreetmap.org/way/756415315",
+        "phone": "+30 2310 489100",
+        "website": "https://isuzu.gr/emporoi/"
+      }
+    }
+  ]
+}

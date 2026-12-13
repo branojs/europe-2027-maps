@@ -1,5 +1,6 @@
 import {coordinatesOf, fetchData, routeSourcesOf, validateGeoJSON, validateManifest} from './data.js';
 import {setupPlaces} from './places.js?v=2';
+import {setupWorkshops} from './workshops.js';
 
 const fullLoop = 'continental-detailed-exploration';
 const fallback = 'continental-detailed-kapikule';
@@ -43,6 +44,7 @@ const collection = features => ({type: 'FeatureCollection', features});
 
 let manifest;
 let places;
+let workshops;
 let map;
 let mapReady = false;
 let mapSettled = false;
@@ -75,6 +77,7 @@ function updateLoading() {
 function useStyle(name) {
   if (!styles.includes(name) || !map) return;
   popup?.remove();
+  workshops?.close();
   mapReady = false;
   mapSettled = false;
   basemapFailed = false;
@@ -123,6 +126,7 @@ function initializeMap() {
       layerIds.length = sourceIds.length = hitIds.length = 0;
       paint();
       places?.paint();
+      workshops?.paint();
       updateLoading();
     });
     map.on('idle', () => {
@@ -152,7 +156,8 @@ function initializeMap() {
     map.on('moveend', () => places?.renderList());
     map.on('click', showFeature);
     map.on('mousemove', event => {
-      map.getCanvas().style.cursor = places?.hits(event.point).length || queryFeatures(event.point).length ? 'pointer' : '';
+      map.getCanvas().style.cursor = workshops?.hit(event.point) ||
+        places?.hits(event.point).length || queryFeatures(event.point).length ? 'pointer' : '';
     });
     useStyle($('basemap').value);
   } catch (error) {
@@ -547,6 +552,7 @@ function paint() {
     }, true);
   }
   places?.raisePins();
+  workshops?.raisePins();
   for (const {source} of points) {
     addLayer({
       id: `${source}-borders`, source, type: 'circle',
@@ -568,8 +574,10 @@ function queryFeatures(point) {
 function showFeature(event) {
   const matches = queryFeatures(event.point);
   popup?.remove();
+  workshops?.close();
   const borderPins = matches.filter(feature => feature.layer.id.endsWith('-borders'));
   if (!borderPins.length) {
+    if (workshops?.handleClick(event.point)) return;
     const overview = matches.find(feature => feature.layer.type === 'circle' && feature.properties.category === 'overview-stop');
     if (overview && places?.openOverview(overview.properties.id)) return;
     if (places?.handleClick(event.point)) return;
@@ -668,6 +676,15 @@ async function start() {
     openPanel: () => setPanel(true),
     onOpen: () => {
       popup?.remove();
+      workshops?.close();
+      if (media.matches) setPanel(false);
+    }
+  });
+  workshops = setupWorkshops({
+    getMap: () => mapReady ? map : undefined,
+    navigation: places.navigation,
+    onOpen: () => {
+      places.close();
       if (media.matches) setPanel(false);
     }
   });

@@ -7,9 +7,9 @@
   <title>Europe 2027 · Expedition Route Explorer</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="assets/maplibre-gl.css">
-  <link rel="stylesheet" href="styles.css?v=places-2">
+  <link rel="stylesheet" href="styles.css?v=workshops-1">
   <script src="assets/maplibre-gl.js" defer></script>
-  <script type="module" src="app.js?v=places-2"></script>
+  <script type="module" src="app.js?v=workshops-1"></script>
 </head>
 <body>
   <header class="masthead">
@@ -59,15 +59,22 @@
           </div>
           <fieldset><legend>Route sections</legend><div id="route-layers" class="layer-list"></div></fieldset>
           <fieldset><legend>Locations</legend><div id="point-layers" class="layer-list"></div></fieldset>
+          <fieldset>
+            <legend>Workshops</legend>
+            <div class="layer-list"><label><input id="show-workshops" type="checkbox"> Show repair shops</label></div>
+            <ul id="workshop-key" hidden></ul>
+            <p id="workshop-status" class="hint" aria-live="polite"></p>
+          </fieldset>
         </section>
       </div>
     </aside>
     <section class="map-stage" aria-label="Interactive route map">
       <div id="map"></div>
-      <div class="map-actions" aria-label="Map extent">
+      <div class="map-actions" aria-label="Map tools">
         <button id="fit-selected" type="button" disabled>Fit route</button>
         <button id="fit-all" type="button" hidden disabled>Fit both</button>
         <button id="open-places" type="button">Places</button>
+        <button id="toggle-workshops" type="button" aria-pressed="false">Workshops</button>
       </div>
       <div id="notice" role="status" aria-live="polite"><span id="loading">Loading map and routes…</span><span id="data-error"></span><span id="map-error"></span><span id="location-status"></span></div>
       <aside id="place-card" aria-labelledby="place-title" hidden>
