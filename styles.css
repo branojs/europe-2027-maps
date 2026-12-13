@@ -127,3 +127,40 @@ legend { padding: 0; font-size: .81rem; font-weight: 650; margin-bottom: 4px; }
   .map-actions { top: 8px; }
   .masthead { min-height: 51px; padding-top: max(3px, env(safe-area-inset-top)); padding-bottom: 3px; }
 }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+#historical { margin-top: 10px; }
+.crossing-button { margin-top: 12px; }
+.route-notes { margin-top: 10px; color: var(--muted); font-size: .85rem; }
+.inline-check { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; font-size: .82rem; cursor: pointer; }
+#place-search { width: 100%; min-height: 42px; margin-bottom: 7px; padding: 0 9px; border: 1px solid var(--line); border-radius: 7px; color: inherit; cursor: text; }
+.place-filters { display: flex; flex-wrap: wrap; gap: 0 12px; }
+#place-results { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
+#place-results button { width: 100%; text-align: left; line-height: 1.3; padding: 7px 9px; }
+#place-results small { display: block; color: var(--muted); font-size: .75rem; }
+#place-card { position: absolute; z-index: 4; bottom: 47px; left: 14px; width: min(420px, calc(100% - 28px)); max-height: calc(100% - 120px); overflow: auto; overscroll-behavior: contain; background: var(--paper); border: 1px solid var(--line); border-radius: 13px; box-shadow: 0 6px 28px #20352f35; padding: 16px; }
+#place-card h2 { padding-right: 36px; font-size: 1.15rem; line-height: 1.25; }
+#close-place { position: absolute; top: 6px; right: 6px; min-height: 42px; min-width: 42px; border: 0; font-size: 1.3rem; }
+.place-view { margin-top: 4px; color: var(--muted); }
+#place-card figure { margin: 12px 0; }
+#place-card img { display: block; width: 100%; max-height: 190px; object-fit: cover; border-radius: 7px; }
+#place-card figcaption { margin-top: 4px; color: var(--muted); font-size: .74rem; }
+.place-facts { display: grid; grid-template-columns: 108px 1fr; gap: 5px 10px; margin: 12px 0; font-size: .86rem; }
+.place-facts dt { font-weight: 650; }
+.place-facts dd { margin: 0; }
+.place-sources, .navigation-links { display: flex; gap: 5px 10px; flex-wrap: wrap; align-items: center; }
+.place-sources { margin-bottom: 10px; font-size: .8rem; }
+.navigation-links a, .place-sources a, #place-card figcaption a { color: var(--accent); }
+.navigation-links { margin-top: 6px; font-size: .8rem; }
+.navigation-links .navigation-label { flex-basis: 100%; font-weight: 650; margin: 0; }
+.navigation-links a, .navigation-links button { display: inline-flex; align-items: center; min-height: 36px; }
+.navigation-links small { flex-basis: 100%; user-select: all; }
+#location-status { color: var(--accent); }
+@media (max-width: 760px), (max-height: 520px) and (pointer: coarse) {
+  #place-card { bottom: 0; left: 0; width: 100%; max-height: 63%; padding-bottom: max(16px, env(safe-area-inset-bottom)); border-radius: 14px 14px 0 0; }
+  #place-card img { max-height: min(150px, 21vh); }
+  .navigation-links a, .navigation-links button { min-height: 44px; }
+  #place-search { font-size: 16px; }
+  .map-actions { gap: 4px; }
+  .map-actions button { padding: 0 7px; }
+}

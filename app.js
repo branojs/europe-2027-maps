@@ -1,4 +1,9 @@
 import {coordinatesOf, fetchData, routeSourcesOf, validateGeoJSON, validateManifest} from './data.js';
+import {setupPlaces} from './places.js?v=1';
+
+const fullLoop = 'continental-detailed-exploration';
+const fallback = 'continental-detailed-kapikule';
+const routeChoices = [fullLoop, 'direct-nice-kapikule', 'baseline-2027'];
 
 const $ = id => document.getElementById(id);
 const create = (tag, content, className) => {
@@ -25,7 +30,8 @@ const categoryDefaults = {
 const media = matchMedia('(max-width: 760px), (max-height: 520px) and (pointer: coarse)');
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const units = [['distanceKm', 'Distance', 'km'], ['drivingHours', 'Estimated driving time', 'h'],
-  ['drivingDays', 'Estimated driving days', 'days'], ['durationDays', 'Expedition duration', 'days']];
+  ['durationDays', 'Expedition duration', 'days'],
+  ['stressDays', '110-day transit stress case', 'days']];
 const number = new Intl.NumberFormat(undefined, {maximumFractionDigits: 2});
 const signed = new Intl.NumberFormat(undefined, {maximumFractionDigits: 1, signDisplay: 'exceptZero'});
 const format = (value, unit) => value == null ? 'Unavailable' : `${number.format(value)} ${unit}`;
@@ -35,6 +41,7 @@ const humanize = id => id.charAt(0).toUpperCase() + id.slice(1).replaceAll('-', 
 const collection = features => ({type: 'FeatureCollection', features});
 
 let manifest;
+let places;
 let map;
 let mapReady = false;
 let mapSettled = false;
@@ -86,9 +93,26 @@ function initializeMap() {
     if (!window.maplibregl) throw new Error('MapLibre could not be loaded.');
     map = new maplibregl.Map({
       container: 'map', center: [64, 43], zoom: 2.2, maxPitch: 75,
-      attributionControl: false
+      attributionControl: false, locale: {'GeolocateControl.FindMyLocation': 'My location'}
     });
     map.addControl(new maplibregl.NavigationControl({visualizePitch: true}), 'top-right');
+    const locate = new maplibregl.GeolocateControl({
+      trackUserLocation: true, showUserLocation: true, showAccuracyCircle: true,
+      positionOptions: {enableHighAccuracy: true, timeout: 12000, maximumAge: 5000}
+    });
+    map.addControl(locate, 'top-right');
+    locate.on('trackuserlocationstart', () => {
+      if (media.matches) setPanel(false);
+      $('location-status').textContent = 'Finding your location…';
+    });
+    const clearLocationStatus = () => { $('location-status').textContent = ''; };
+    locate.on('geolocate', clearLocationStatus);
+    locate.on('trackuserlocationend', clearLocationStatus);
+    locate.on('error', event => {
+      $('location-status').textContent = event.code === 1
+        ? 'Allow location for this site in your browser settings.'
+        : 'Could not update your location. Check device location services and try again.';
+    });
     map.addControl(new maplibregl.ScaleControl({unit: 'metric'}), 'bottom-left');
     map.addControl(new maplibregl.AttributionControl({compact: true}), 'bottom-right');
     new ResizeObserver(() => map.resize()).observe($('map'));
@@ -97,6 +121,7 @@ function initializeMap() {
       mapReady = true;
       layerIds.length = sourceIds.length = hitIds.length = 0;
       paint();
+      places?.paint();
       updateLoading();
     });
     map.on('idle', () => {
@@ -123,9 +148,10 @@ function initializeMap() {
     map.on('webglcontextlost', () => {
       $('map-error').textContent = 'The map lost its graphics connection. Refresh to restore it.';
     });
+    map.on('moveend', () => places?.renderList());
     map.on('click', showFeature);
     map.on('mousemove', event => {
-      map.getCanvas().style.cursor = queryFeatures(event.point).length ? 'pointer' : '';
+      map.getCanvas().style.cursor = places?.hits(event.point).length || queryFeatures(event.point).length ? 'pointer' : '';
     });
     useStyle($('basemap').value);
   } catch (error) {
@@ -152,16 +178,22 @@ function categoryLabel(id) {
 function renderScenarios() {
   const normal = $('scenario-list');
   const archived = $('archive-list');
+  const historical = $('historical-list');
   normal.replaceChildren();
   archived.replaceChildren();
-  for (const scenario of manifest.scenarios) {
+  historical.replaceChildren();
+  const ordered = [...routeChoices.map(id => manifest.scenarios.find(item => item.id === id)).filter(Boolean),
+    ...manifest.scenarios.filter(item => !routeChoices.includes(item.id) && item.id !== fallback)];
+  for (const scenario of ordered) {
     const selected = scenario.id === active;
     const row = create('div', null, `scenario-row${selected ? ' active' : ''}`);
     const checkbox = create('input');
     checkbox.type = 'checkbox';
     checkbox.id = `visible-${scenario.id}`;
     checkbox.checked = visible.has(scenario.id);
-    checkbox.setAttribute('aria-label', `Show ${scenario.name} on map`);
+    checkbox.setAttribute('aria-label', `Compare ${scenario.name}`);
+    checkbox.title = `Compare ${scenario.name}`;
+    checkbox.disabled = selected;
     const toggle = create('label', null, 'visibility');
     toggle.append(checkbox);
     const button = create('button', null, 'scenario-name');
@@ -169,35 +201,36 @@ function renderScenarios() {
     button.setAttribute('aria-pressed', String(selected));
     const swatch = create('span', null, 'swatch');
     swatch.style.setProperty('--scenario-color', scenario.color);
-    button.append(swatch, create('span', scenario.name), create('span', scenario.status, 'status'));
+    button.append(swatch, create('span', scenario.name));
     checkbox.addEventListener('change', () => {
       if (checkbox.checked) {
-        visible.add(scenario.id);
+        visible = new Set([active, scenario.id]);
       } else {
         visible.delete(scenario.id);
-        if (selected && visible.size) active = activeScenarios()[0].id;
       }
       refreshSelection();
       $(checkbox.id)?.focus();
     });
     button.addEventListener('click', () => {
       active = scenario.id;
-      visible.add(active);
-      refreshSelection();
+      visible = new Set([active]);
+      refreshSelection({fit: true});
       document.querySelector('.scenario-row.active button')?.focus();
     });
-    row.append(toggle, button);
-    (scenario.status === 'archived' ? archived : normal).append(row);
+    if (scenario.status !== 'archived') row.append(toggle);
+    row.append(button);
+    const list = routeChoices.includes(scenario.id) ? normal : scenario.status === 'archived' ? historical : archived;
+    list.append(row);
   }
-  $('archive').hidden = !archived.childElementCount;
-  if (activeScenarios().some(scenario => scenario.status === 'archived')) $('archive').open = true;
+  $('historical').hidden = !historical.childElementCount;
+  $('archive').hidden = !archived.childElementCount && !historical.childElementCount;
+  if (activeScenarios().some(item => !routeChoices.includes(item.id) && item.id !== fallback)) $('archive').open = true;
+  if (activeScenarios().some(item => item.status === 'archived')) $('historical').open = true;
 }
 
 function formatDelta(value, reference, unit) {
   if (value == null || reference == null) return 'Unavailable';
-  const delta = value - reference;
-  const relative = reference === 0 ? 'relative unavailable' : `${signed.format(delta * 100 / reference)}%`;
-  return `${signed.format(delta)} ${unit} (${relative})`;
+  return `${signed.format(value - reference)} ${unit}`;
 }
 
 function renderStats() {
@@ -213,11 +246,31 @@ function renderStats() {
   for (const [field, label, unit] of units) {
     const item = create('div');
     const value = selected.statistics[field];
-    item.append(create('dt', label), create('dd', field === 'durationDays' ? formatExpeditionDuration(value) : format(value, unit)));
+    if (field === 'stressDays' && value == null) continue;
+    const title = field === 'durationDays'
+      ? selected.statistics.stressDays == null ? 'Historical expedition model' : '100-day transit model'
+      : label;
+    item.append(create('dt', title), create('dd', unit === 'days' ? formatExpeditionDuration(value) : format(value, unit)));
     list.append(item);
   }
   panel.append(list);
-  if (selected.notes) panel.append(create('p', selected.notes, 'notes'));
+  if ([fullLoop, fallback].includes(active)) {
+    const other = active === fullLoop ? fallback : fullLoop;
+    const crossing = create('button', active === fullLoop ? 'Show Kapıkule fallback' : 'Show conditional İpsala', 'crossing-button');
+    crossing.type = 'button';
+    crossing.addEventListener('click', () => {
+      active = other;
+      visible = new Set([other, ...[...visible].filter(id => ![fullLoop, fallback].includes(id))]);
+      refreshSelection();
+      panel.querySelector('.crossing-button')?.focus();
+    });
+    panel.append(crossing);
+  }
+  if (selected.notes) {
+    const model = create('details', null, 'route-notes');
+    model.append(create('summary', 'Model and route notes'), create('p', selected.notes, 'notes'));
+    panel.append(model);
+  }
   const revision = `Revision ${selected.revision} · Updated ${selected.updatedAt ?? 'unavailable'}`;
   panel.append(create('p', `${revision} · Calculated ${selected.calculatedAt ?? 'unavailable'}`, 'revision'));
 
@@ -228,24 +281,26 @@ function renderStats() {
 
   const compared = activeScenarios();
   if (compared.length < 2) return;
-  const reference = manifest.scenarios.find(s => s.id === manifest.referenceScenarioId);
+  const reference = selected;
   const comparison = create('div', null, 'comparison');
   comparison.append(create('h3', 'Comparison'), create('p', `Reference · ${reference.name}`, 'comparison-reference'));
   const table = create('table');
   const head = table.createTHead().insertRow();
-  for (const label of ['Scenario', 'Distance Δ', 'Driving time Δ']) {
+  for (const label of ['Route', 'km Δ', 'Drive Δ', 'Days Δ']) {
     const th = create('th', label);
     th.scope = 'col';
     head.append(th);
   }
   const body = table.createTBody();
-  for (const scenario of compared) {
+  for (const scenario of compared.filter(item => item.id !== reference.id)) {
     const row = body.insertRow();
     const name = create('th', scenario.name);
     name.scope = 'row';
     row.append(name);
-    for (const [field, , unit] of units.slice(0, 2)) {
-      row.insertCell().textContent = formatDelta(scenario.statistics[field], reference.statistics[field], unit);
+    for (const [field, , unit] of units.slice(0, 3)) {
+      const sameModel = scenario.statistics.stressDays != null && reference.statistics.stressDays != null;
+      row.insertCell().textContent = field === 'durationDays' && !sameModel ? '—'
+        : formatDelta(scenario.statistics[field], reference.statistics[field], unit);
     }
   }
   comparison.append(table);
@@ -316,6 +371,7 @@ async function refreshSelection({fit = false, writeLink = true, message = ''} = 
   renderRouteCredits();
   renderLayers();
   paint();
+  places?.refresh();
   updateFitButtons();
   if (fit && map) fitMap(false, false);
 }
@@ -364,7 +420,7 @@ function allFeatures(scenario) {
 
 function visibleFeatures(scenario) {
   return allFeatures(scenario).filter(({properties: p}) => p.kind === 'route'
-    ? !groupsOff.has(p.group) : !categoriesOff.has(p.category));
+    ? !groupsOff.has(p.group) : !categoriesOff.has(p.category) && !p.category.startsWith('scenic-p'));
 }
 
 function renderLayers() {
@@ -373,7 +429,7 @@ function renderLayers() {
   for (const scenario of activeScenarios()) {
     for (const {properties: p} of allFeatures(scenario)) {
       if (p.kind === 'route') sections.add(p.group);
-      else locations.add(p.category);
+      else if (!p.category.startsWith('scenic-p')) locations.add(p.category);
     }
   }
   for (const [id, keys, off, display] of [
@@ -420,16 +476,28 @@ function paint() {
   const routes = [];
   const points = [];
   const dark = $('basemap').value === 'dark';
+  const geometries = new Map();
+  if (loaded.length > 1) {
+    for (const scenario of loaded) {
+      for (const feature of visibleFeatures(scenario).filter(item => item.properties.kind === 'route')) {
+        const key = JSON.stringify(feature.geometry);
+        geometries.set(key, (geometries.get(key) ?? 0) + 1);
+      }
+    }
+  }
   for (const [index, scenario] of loaded.entries()) {
     const source = `expedition-${scenario.id}`;
     const features = visibleFeatures(scenario).map(feature => ({...feature, properties: {
-      ...feature.properties, scenario: scenario.id, pattern: routePattern(feature.properties)
+      ...feature.properties, scenario: scenario.id, pattern: routePattern(feature.properties),
+      shared: loaded.length > 1 && geometries.get(JSON.stringify(feature.geometry)) > 1
     }}));
     map.addSource(source, {type: 'geojson', data: collection(features)});
     sourceIds.push(source);
     const width = Math.max(3, 4 + Math.min(6, (loaded.length - 1 - index) * 3));
     const widthByZoom = ['interpolate', ['linear'], ['zoom'], 2, width * .72, 5, width];
-    const linePaint = {'line-width': widthByZoom, 'line-color': scenario.color};
+    const linePaint = {'line-width': widthByZoom,
+      'line-color': ['case', ['get', 'shared'], dark ? '#a5b2b0' : '#788783', scenario.color],
+      'line-opacity': ['case', ['get', 'shared'], 0.45, 0.96]};
     for (const [pattern, dash] of Object.entries(routeStyles)) {
       routes.push({
         id: `${source}-${pattern}`, source, type: 'line',
@@ -471,6 +539,7 @@ function paint() {
       }
     }, true);
   }
+  places?.raisePins();
 }
 
 function queryFeatures(point) {
@@ -481,6 +550,8 @@ function queryFeatures(point) {
 function showFeature(event) {
   const matches = queryFeatures(event.point);
   popup?.remove();
+  if (places?.handleClick(event.point)) return;
+  places?.close();
   if (!matches.length) return;
   const markers = matches.filter(feature => feature.properties.kind === 'location');
   const features = markers.length ? markers : matches;
@@ -495,6 +566,11 @@ function showFeature(event) {
     article.append(create('h3', p.name), create('p', scenario.name, 'status'));
     if (p.kind === 'location') {
       article.append(create('p', categoryLabel(p.category)));
+      const feature = features.find(item => item.properties === p);
+      if (feature?.geometry.type === 'Point') {
+        const [lon, lat] = feature.geometry.coordinates;
+        article.append(places.navigation(feature.geometry.coordinates, p.name, false, lon >= 39 && lat >= 42));
+      }
       if (p.description) article.append(create('p', p.description));
     } else {
       article.append(create('p', `${groupLabel(p.group)} · ${geometryLabels[p.geometryStatus]} · ${humanize(p.transport)}`),
@@ -509,12 +585,16 @@ function showFeature(event) {
 
 function fittingPoints(onlySelected) {
   return activeScenarios().filter(scenario => !onlySelected || scenario.id === active)
-    .flatMap(visibleFeatures).flatMap(feature => coordinatesOf(feature.geometry));
+    .flatMap(scenario => {
+      const features = visibleFeatures(scenario);
+      return features.length ? features : allFeatures(scenario).filter(item => item.properties.category?.startsWith('scenic-p'));
+    }).flatMap(feature => coordinatesOf(feature.geometry));
 }
 
 function updateFitButtons() {
   const scenarios = activeScenarios();
-  $('fit-selected').disabled = !map || !scenarios.some(scenario => scenario.id === active && visibleFeatures(scenario).length);
+  $('fit-all').hidden = scenarios.length < 2;
+  $('fit-selected').disabled = !map || !scenarios.some(scenario => scenario.id === active && allFeatures(scenario).length);
   $('fit-all').disabled = !map || !scenarios.some(scenario => visibleFeatures(scenario).length);
 }
 
@@ -556,6 +636,18 @@ async function start() {
   });
   $('fit-selected').addEventListener('click', () => fitMap(true));
   $('fit-all').addEventListener('click', () => fitMap(false));
+  places = setupPlaces({
+    getMap: () => mapReady ? map : undefined,
+    getRoute: () => {
+      const scenario = manifest?.scenarios.find(item => item.id === active);
+      return scenario ? allFeatures(scenario).filter(item => item.properties.kind === 'route' && item.properties.transport === 'road') : [];
+    },
+    openPanel: () => setPanel(true),
+    onOpen: () => {
+      popup?.remove();
+      if (media.matches) setPanel(false);
+    }
+  });
   initializeMap();
   try {
     const url = new URL('scenarios.json', document.baseURI);
@@ -568,6 +660,7 @@ async function start() {
       groupsOff.clear();
       categoriesOff.clear();
       $('archive').open = false;
+      $('historical').open = false;
       refreshSelection({fit: true});
     });
     window.addEventListener('popstate', () => refreshSelection({fit: true, writeLink: false, message: setSelectionFromUrl()}));

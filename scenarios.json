@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "defaultScenarioId": "baseline-2027",
+  "defaultScenarioId": "continental-detailed-exploration",
   "referenceScenarioId": "baseline-2027",
   "routeGroups": {
     "european-circuit": "European circuit",
@@ -94,11 +94,11 @@
     },
     {
       "id": "baseline-2027",
-      "name": "Baseline 2027 — core destinations",
+      "name": "Core destinations",
       "status": "working",
       "description": "International round trip via approved outbound corridor, five mandatory European destinations and a conservative Schengen-only return. Optional excursions excluded.",
-      "revision": 2,
-      "updatedAt": "2026-12-10",
+      "revision": 3,
+      "updatedAt": "2026-12-13",
       "calculatedAt": "2026-12-10",
       "geojson": "routes/baseline-2027.geojson",
       "color": "#176d58",
@@ -106,14 +106,15 @@
         "distanceKm": 19434.879500000003,
         "drivingHours": 257.20966666666664,
         "drivingDays": 42.9,
-        "durationDays": 212
+        "durationDays": 182,
+        "stressDays": 192
       },
-      "notes": "Planning comparison only; no fixed itinerary or approved return selection. Excludes domestic China driving, optional excursions, stops, border queues, actual traffic and delays. Car-profile estimates; border and motorhome suitability require independent checks. Driving days = OSRM hours / 6 (equivalent days, not calendar driving days). Expedition duration is an illustrative equal-exploration-time comparison: 130 days outside the European circuit plus 82 days for the European circuit, using a common 190-hour discretionary activity benchmark, four workdays/week, 20% European driving uplift, 3h/week local driving, 5h/week logistics and scenario ferry allowance. Not a planned duration, deadline or legal clearance."
+      "notes": "This comparison keeps the existing 82-day European model and adds 100 or 110 days for Eurasian transit. Includes the same five mandatory destinations and excludes sightseeing detours. The calendar figures are flexible planning estimates."
     },
     {
       "id": "continental-scenic-catalogue",
       "name": "Continental scenic catalogue — no UK",
-      "status": "candidate",
+      "status": "archived",
       "geojson": "routes/continental-scenic-catalogue.geojson",
       "revision": 3,
       "updatedAt": "2026-12-11",
@@ -256,7 +257,7 @@
     {
       "id": "british-isles-scenic-catalogue",
       "name": "British Isles scenic catalogue — conditional",
-      "status": "candidate",
+      "status": "archived",
       "description": "39 conditional British Isles scenic candidates, separate from continental catalogue. Points only.",
       "revision": 2,
       "updatedAt": "2026-12-11",
@@ -272,7 +273,7 @@
     },
     {
       "id": "continental-detailed-exploration",
-      "name": "Detailed complete exploration loop",
+      "name": "Full exploration loop",
       "status": "candidate",
       "geojson": "routes/continental-detailed-exploration.geojson",
       "revision": 2,
@@ -284,13 +285,14 @@
         "distanceKm": 33644.770200000006,
         "drivingHours": 504.25505555555554,
         "drivingDays": 84.04250925925926,
-        "durationDays": 273
+        "durationDays": 273,
+        "stressDays": 283
       },
       "notes": "Comparable duration uses 100 days for Eurasian transit, four workdays per week, a 190 h discretionary benchmark, 20% European driving uplift and 32 h explicit ferry allowance. The 110-day transit stress case adds ten calendar days. OSRM totals include embedded local ferries and exclude explicit schematic sea crossings. Display geometry uses nominal 50 m simplification. Seasonal and vehicle access, crossing eligibility, border queues and local detours are outside the routing model."
     },
     {
       "id": "continental-detailed-kapikule",
-      "name": "Detailed exploration loop — Kapıkule fallback",
+      "name": "Full loop via Kapıkule",
       "status": "candidate",
       "geojson": "routes/continental-detailed-kapikule.geojson",
       "revision": 1,
@@ -302,9 +304,29 @@
         "distanceKm": 33790.4947,
         "drivingHours": 505.71158333333335,
         "drivingDays": 84.28526388888889,
-        "durationDays": 274
+        "durationDays": 274,
+        "stressDays": 284
       },
       "notes": "Comparable duration uses 100 days for Eurasian transit, four workdays per week, a 190 h discretionary benchmark, 20% European driving uplift and 32 h explicit ferry allowance. The 110-day transit stress case adds ten calendar days. OSRM totals include embedded local ferries and exclude explicit schematic sea crossings. Display geometry uses nominal 50 m simplification. Seasonal and vehicle access, crossing eligibility, border queues and local detours are outside the routing model."
+    },
+    {
+      "id": "direct-nice-kapikule",
+      "name": "Shorter return from Nice",
+      "status": "candidate",
+      "description": "Keep the northern loop, Scotland, Ireland and all five mandatory stops. After Nice, take the direct corridor to Kapıkule for the return through Türkiye.",
+      "geojson": "routes/direct-nice-kapikule.geojson",
+      "revision": 1,
+      "updatedAt": "2026-12-13",
+      "calculatedAt": "2026-12-13",
+      "color": "#a65324",
+      "statistics": {
+        "distanceKm": 31722.034,
+        "drivingHours": 452.99833333333333,
+        "drivingDays": 75.49972222222222,
+        "durationDays": 256,
+        "stressDays": 266
+      },
+      "notes": "Same comparison model as the full loop, with 32 hours of separate ferry allowance. The Nice–Kapıkule connector was re-routed via intermediate road anchors from the existing inland corridor. Counts include embedded local ferries and exclude explicit schematic sea crossings."
     }
   ]
 }

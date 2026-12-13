@@ -12,9 +12,10 @@ From the repository root, run `python3 -m http.server 3000` and open [localhost:
 
 | Path | Role |
 | --- | --- |
-| `index.html`, `styles.css`, `app.js`, `data.js` | Static application and data validation |
+| `index.html`, `styles.css`, `app.js`, `data.js`, `places.js` | Static application and data validation |
 | `scenarios.json` | Version 1 scenario catalog and labels |
 | `routes/*.geojson` | Scenario geometry and feature metadata |
+| `places.geojson` | Shared scenic catalogue with stable SC identifiers and optional verified access points, sources and photo credits |
 | `routes/test.geojson` | Original Bratislava–Bern geometry preserved as a fixture |
 | `assets/` | Vendored MapLibre GL JS and CSS, version 5.24.1, with license |
 | `.nojekyll` | Static Pages publication marker |
@@ -25,7 +26,11 @@ Vanilla HTML, CSS and JavaScript use MapLibre GL JS and OpenFreeMap public vecto
 
 ## Using the viewer
 
-Click a scenario name to inspect it and display its route. Check multiple scenarios to compare routes. Uncheck a scenario to hide it, or use **Reset to default** to restore the default and all layers. **Fit selected** frames the selected scenario’s visible geometry and **Fit visible** frames all displayed geometry. The map uses native drag, zoom, rotate and pitch controls, with a navigation compass for resetting orientation. **Show panel** opens controls on a phone, and fitting the map collapses it again.
+Select a route to see its details or check a second route to compare. Matching route sections are muted in a comparison. The default is the full working loop. Its route details contain the switch between conditional İpsala and the Kapıkule fallback. **More comparisons** contains previous route combinations and historical maps. **Fit route** frames the selected route, **Fit both** frames both displayed routes and **Reset** restores the default route and route layers.
+
+**Places** opens the scenic list. Search by name or scenic ID, filter by access type or show places within about 25 km of the selected route as the crow flies. The distance filter uses the published road geometry and does not estimate driving detours. Map links use the researched parking point or trailhead when available. An indicative pin opens the general area. Photo credits and licences appear on each card.
+
+The crosshair button is **My location**. If you grant permission, the dot and accuracy circle update on the map. Panning away lets you browse while the dot continues updating. Use the button to resume following or switch location tracking off. The viewer does not store, publish or include your coordinates in share links.
 
 The **Map layers** controls affect all visible scenarios and keep their state while switching basemaps or projections. The route key shows the geometry conventions. Where routes overlap, broader and narrower strokes share the same geographic alignment. Click the overlap to inspect matching route sections. Shared paths with especially similar colors or many scenarios can still be hard to distinguish, so use the visibility controls for a closer comparison. Labels are reduced at continental zooms. Globe mode emphasizes overview and changes toward a planar view at local scales as MapLibre zooms in.
 

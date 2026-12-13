@@ -7,9 +7,9 @@
   <title>Europe 2027 · Expedition Route Explorer</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="assets/maplibre-gl.css">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=places-1">
   <script src="assets/maplibre-gl.js" defer></script>
-  <script type="module" src="app.js?v=3eca26e"></script>
+  <script type="module" src="app.js?v=places-1"></script>
 </head>
 <body>
   <header class="masthead">
@@ -23,12 +23,33 @@
     <aside id="sidebar" aria-label="Expedition scenarios">
       <div class="panel-inner">
         <section aria-labelledby="scenario-heading">
-          <div class="section-heading"><h2 id="scenario-heading">Scenarios</h2><button id="reset" class="quiet" type="button" disabled>Reset to default</button></div>
-          <p class="hint">Select a scenario for details. Use checkboxes to compare routes.</p>
+          <div class="section-heading"><h2 id="scenario-heading">Route</h2><button id="reset" class="quiet" type="button" disabled>Reset</button></div>
           <div id="scenario-list" class="scenario-list"></div>
-          <details id="archive" hidden><summary>Archived scenarios</summary><div id="archive-list" class="scenario-list"></div></details>
+          <details id="archive" hidden><summary>More comparisons</summary><div id="archive-list" class="scenario-list"></div>
+            <details id="historical" hidden><summary>Historical maps and tests</summary><div id="historical-list" class="scenario-list"></div></details>
+          </details>
         </section>
         <section id="statistics" aria-labelledby="stats-heading"></section>
+        <section aria-labelledby="places-heading">
+          <div class="section-heading"><h2 id="places-heading" tabindex="-1">Places</h2><label class="inline-check"><input type="checkbox" id="show-places" checked> Show pins</label></div>
+          <label class="visually-hidden" for="place-search">Find a scenic place</label>
+          <input id="place-search" type="search" placeholder="Find a scenic place">
+          <label class="visually-hidden" for="access-filter">Access type</label>
+          <select id="access-filter">
+            <option value="">Any access type</option>
+            <option value="road">Roadside or drive</option>
+            <option value="short">Short walk</option>
+            <option value="walk">Walk or hike</option>
+            <option value="transport">Shuttle, lift, boat or local transport</option>
+            <option value="unknown">Access unclear</option>
+          </select>
+          <div class="place-filters">
+            <label class="inline-check"><input type="checkbox" id="places-in-view" checked> In map view</label>
+            <label class="inline-check" title="Within about 25 km in a straight line"><input type="checkbox" id="near-route"> Near this route</label>
+          </div>
+          <p id="places-count" class="hint" aria-live="polite"></p>
+          <ul id="place-results" aria-label="Scenic places"></ul>
+        </section>
         <section aria-labelledby="layers-heading">
           <div class="section-heading"><h2 id="layers-heading">Map layers</h2></div>
           <div class="map-settings">
@@ -43,10 +64,15 @@
     <section class="map-stage" aria-label="Interactive route map">
       <div id="map"></div>
       <div class="map-actions" aria-label="Map extent">
-        <button id="fit-selected" type="button" disabled>Fit selected</button>
-        <button id="fit-all" type="button" disabled>Fit visible</button>
+        <button id="fit-selected" type="button" disabled>Fit route</button>
+        <button id="fit-all" type="button" hidden disabled>Fit both</button>
+        <button id="open-places" type="button">Places</button>
       </div>
-      <div id="notice" role="status" aria-live="polite"><span id="loading">Loading map and scenarios…</span><span id="data-error"></span><span id="map-error"></span></div>
+      <div id="notice" role="status" aria-live="polite"><span id="loading">Loading map and routes…</span><span id="data-error"></span><span id="map-error"></span><span id="location-status"></span></div>
+      <aside id="place-card" aria-labelledby="place-title" hidden>
+        <button id="close-place" type="button" aria-label="Close place details">×</button>
+        <div id="place-details"></div>
+      </aside>
       <details class="key">
         <summary>Route key</summary>
         <ul>

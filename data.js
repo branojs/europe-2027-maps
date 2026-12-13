@@ -1,6 +1,6 @@
 const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const statuses = ['working', 'candidate', 'selected', 'archived', 'test'];
-const stats = ['distanceKm', 'drivingHours', 'drivingDays', 'durationDays'];
+const stats = ['distanceKm', 'drivingHours', 'drivingDays', 'durationDays', 'stressDays'];
 const transports = ['road', 'ferry', 'other'];
 const geometryStatuses = ['calculated', 'schematic', 'unverified'];
 const sourceLicenses = new Map([
