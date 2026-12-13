@@ -3,6 +3,11 @@ import {coordinatesOf, fetchData, validateGeoJSON} from './data.js';
 const sourceId = 'scenic-places';
 const layers = ['places-clusters', 'places-cluster-count', 'places-pins'];
 const nearKm = 25;
+const overviewPlaces = {
+  geiranger: 'sc-110', reine: 'sc-116', senja: 'sc-120', torridon: 'sc-175',
+  quiraing: 'sc-168', glencoe: 'sc-181', causeway: 'sc-188', connemara: 'sc-195',
+  moher: 'sc-197', durmitor: 'sc-150', theth: 'sc-155', meteora: 'sc-163'
+};
 const accessLabels = {
   road: 'Roadside or drive', short: 'Short walk', walk: 'Walk or hike',
   transport: 'Local transport', unknown: 'Access unclear'
@@ -93,6 +98,7 @@ export function setupPlaces({getMap, getRoute, openPanel, onOpen}) {
   const access = byId('access-filter');
   const inView = byId('places-in-view');
   const near = byId('near-route');
+  const hasPhoto = byId('has-photo');
   const pinToggle = byId('show-places');
   const results = byId('place-results');
   const count = byId('places-count');
@@ -180,6 +186,7 @@ export function setupPlaces({getMap, getRoute, openPanel, onOpen}) {
     const query = searchKey(search.value.trim());
     filtered = [...places.values()].filter(({geometry, properties: p}) =>
       (!query || p.search.includes(query)) && (!access.value || p.accessType === access.value) &&
+      (!hasPhoto.checked || Boolean(p.photo)) &&
       (!constrain || closeToRoad(geometry.coordinates, lines)));
     showAll = false;
     renderList();
@@ -196,14 +203,17 @@ export function setupPlaces({getMap, getRoute, openPanel, onOpen}) {
     if (p.photo) {
       const figure = element('figure');
       const img = element('img');
-      img.loading = 'lazy';
       img.referrerPolicy = 'no-referrer';
       img.alt = p.photo.alt;
-      img.src = p.photo.url;
       const caption = element('figcaption');
-      caption.append(link(`Photo · ${p.photo.credit}`, p.photo.source), ' · ', link(p.photo.license, p.photo.licenseUrl), ' · resized');
+      const credit = p.photo.credit ? `Photo · ${p.photo.credit}` : 'Photo source';
+      caption.append(link(credit, p.photo.source), ' · ', link(p.photo.license, p.photo.licenseUrl), ' · resized');
       figure.append(img, caption);
-      img.addEventListener('error', () => { img.hidden = true; });
+      img.addEventListener('error', () => {
+        img.hidden = true;
+        caption.prepend('Image could not load. ');
+      });
+      img.src = p.photo.url;
       body.append(figure);
     }
     const facts = element('dl', null, 'place-facts');
@@ -224,6 +234,13 @@ export function setupPlaces({getMap, getRoute, openPanel, onOpen}) {
     panel.hidden = false;
     onOpen();
     closeButton.focus({preventScroll: true});
+  }
+
+  function openOverview(id) {
+    const placeId = overviewPlaces[id];
+    if (!places.has(placeId)) return false;
+    open(placeId);
+    return true;
   }
 
   function close() {
@@ -266,7 +283,7 @@ export function setupPlaces({getMap, getRoute, openPanel, onOpen}) {
     if (event.key === 'Escape') dismiss();
   });
   search.addEventListener('input', refresh);
-  for (const input of [access, near]) input.addEventListener('change', refresh);
+  for (const input of [access, near, hasPhoto]) input.addEventListener('change', refresh);
   inView.addEventListener('change', renderList);
   pinToggle.addEventListener('change', paint);
   count.textContent = 'Loading places…';
@@ -280,5 +297,5 @@ export function setupPlaces({getMap, getRoute, openPanel, onOpen}) {
     refresh();
   }).catch(() => { count.textContent = 'Places could not load. Refresh to retry.'; });
 
-  return {paint, refresh, raisePins, renderList, close, hits, handleClick, navigation};
+  return {paint, refresh, raisePins, renderList, close, hits, handleClick, navigation, openOverview};
 }

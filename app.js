@@ -1,9 +1,10 @@
 import {coordinatesOf, fetchData, routeSourcesOf, validateGeoJSON, validateManifest} from './data.js';
-import {setupPlaces} from './places.js?v=1';
+import {setupPlaces} from './places.js?v=2';
 
 const fullLoop = 'continental-detailed-exploration';
 const fallback = 'continental-detailed-kapikule';
 const routeChoices = [fullLoop, 'direct-nice-kapikule', 'baseline-2027'];
+const borderColor = '#a32683';
 
 const $ = id => document.getElementById(id);
 const create = (tag, content, className) => {
@@ -448,7 +449,13 @@ function renderLayers() {
         paint();
         updateFitButtons();
       });
-      label.append(input, document.createTextNode(display(key)));
+      label.append(input);
+      if (id === 'point-layers' && key === 'border') {
+        const swatch = create('i', null, 'border-swatch');
+        swatch.setAttribute('aria-hidden', 'true');
+        label.append(swatch);
+      }
+      label.append(document.createTextNode(display(key)));
       parent.append(label);
     }
     if (!keys.size) parent.append(create('p', 'No layers for visible scenarios.', 'hint'));
@@ -516,7 +523,7 @@ function paint() {
   for (const {source, scenario} of points) {
     addLayer({
       id: `${source}-points`, source, type: 'circle',
-      filter: ['==', ['get', 'kind'], 'location'],
+      filter: ['all', ['==', ['get', 'kind'], 'location'], ['!=', ['get', 'category'], 'border']],
       paint: {
         'circle-radius': ['interpolate', ['linear'], ['zoom'], 2, 2.5, 6, 5, 10, 6],
         'circle-color': scenario.color, 'circle-stroke-width': 1.6,
@@ -540,6 +547,17 @@ function paint() {
     }, true);
   }
   places?.raisePins();
+  for (const {source} of points) {
+    addLayer({
+      id: `${source}-borders`, source, type: 'circle',
+      filter: ['all', ['==', ['get', 'kind'], 'location'], ['==', ['get', 'category'], 'border']],
+      paint: {
+        'circle-radius': ['interpolate', ['linear'], ['zoom'], 2, 3.5, 6, 6, 10, 7.5],
+        'circle-color': borderColor, 'circle-stroke-width': 2,
+        'circle-stroke-color': '#ffffff'
+      }
+    }, true);
+  }
 }
 
 function queryFeatures(point) {
@@ -550,11 +568,16 @@ function queryFeatures(point) {
 function showFeature(event) {
   const matches = queryFeatures(event.point);
   popup?.remove();
-  if (places?.handleClick(event.point)) return;
+  const borderPins = matches.filter(feature => feature.layer.id.endsWith('-borders'));
+  if (!borderPins.length) {
+    const overview = matches.find(feature => feature.layer.type === 'circle' && feature.properties.category === 'overview-stop');
+    if (overview && places?.openOverview(overview.properties.id)) return;
+    if (places?.handleClick(event.point)) return;
+  }
   places?.close();
   if (!matches.length) return;
   const markers = matches.filter(feature => feature.properties.kind === 'location');
-  const features = markers.length ? markers : matches;
+  const features = borderPins.length ? borderPins : markers.length ? markers : matches;
   const seen = new Set();
   const content = create('div');
   for (const {properties: p} of features) {

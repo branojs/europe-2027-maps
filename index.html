@@ -7,9 +7,9 @@
   <title>Europe 2027 · Expedition Route Explorer</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="assets/maplibre-gl.css">
-  <link rel="stylesheet" href="styles.css?v=places-1">
+  <link rel="stylesheet" href="styles.css?v=places-2">
   <script src="assets/maplibre-gl.js" defer></script>
-  <script type="module" src="app.js?v=places-1"></script>
+  <script type="module" src="app.js?v=places-2"></script>
 </head>
 <body>
   <header class="masthead">
@@ -46,6 +46,7 @@
           <div class="place-filters">
             <label class="inline-check"><input type="checkbox" id="places-in-view" checked> In map view</label>
             <label class="inline-check" title="Within about 25 km in a straight line"><input type="checkbox" id="near-route"> Near this route</label>
+            <label class="inline-check"><input type="checkbox" id="has-photo"> With photos</label>
           </div>
           <p id="places-count" class="hint" aria-live="polite"></p>
           <ul id="place-results" aria-label="Scenic places"></ul>
@@ -76,6 +77,7 @@
       <details class="key">
         <summary>Route key</summary>
         <ul>
+          <li><i class="border-swatch" aria-hidden="true"></i>Border crossing</li>
           <li><i class="sample calculated"></i>Calculated road</li>
           <li><i class="sample schematic"></i>Schematic</li>
           <li><i class="sample ferry"></i>Ferry</li>
